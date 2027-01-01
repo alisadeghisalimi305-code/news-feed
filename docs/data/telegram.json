@@ -2,14 +2,484 @@
  "status": "ok",
  "channel": "dakke_khabari7",
  "title": "دکه خبر",
- "updated": "2027-01-01T04:24:33+00:00",
+ "updated": "2027-01-01T14:05:22+00:00",
  "posts": [
+  {
+   "id": 138138,
+   "text": "🔴دستور تخلیه به خونه‌های اطراف کوه بیرمی داده شده!\n\nکوه بیرمی واقع در خورموج بوشهره و سایت موشکی خورموج همونجا قرار داره که توی جنگ ۴۰ روزه چندین بار مورد حمله قرار گرفت.\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T12:15:06+00:00",
+   "views": "985",
+   "url": "https://t.me/dakke_khabari7/138138",
+   "images": []
+  },
+  {
+   "id": 138137,
+   "text": "🔴پشماتون بریزه؛\nتو مدینه همراه با خرما و آب به نمازگزاران آیفون ۱۷ هدیه میدن!\n\n‌",
+   "has_video": true,
+   "date": "2027-01-01T12:15:06+00:00",
+   "views": "963",
+   "url": "https://t.me/dakke_khabari7/138137",
+   "images": []
+  },
+  {
+   "id": 138136,
+   "text": "🔴پهنای باند اینترنت هرلحظه داره بیشتر کاهش پیدا میکنه؛ به طوری‌که هرلحظه ممکنه بریم روبیکا.\nهم سالگرد ۱۸ و ۱۹ دی و هم حملات آمریکا\n‌",
+   "has_video": false,
+   "date": "2027-01-01T12:15:06+00:00",
+   "views": "930",
+   "url": "https://t.me/dakke_khabari7/138136",
+   "images": [
+    {
+     "src": "media/tg/138136_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/LV4d582TYNXX0dD5FxdoDbhwytiSONKVMLfhqeIu1phsrzRR6EQfEglIUokxoVFhu7f7yUb8LANQMJi8sfxd9AHmPbRpuW-zMB1jjexKzEyGE1-a6rmg1_B1Pyi_HkmDYs-mOsOSy_C597tbbP7nFKpQM3mz1V1_vU_xq-jFouJFZLHvj8SG4tiouPSthr7hGxZlH_j4SuqtkEuAdGjU4xUa4uuZA3ws_J_Bt1J-QtjDzs6m4jHmIIFG1IhAVfU6K5htxe1NVhhjrqxu4-EJivRH_pzvSIVT0LL6ciNYd-ykhZ7tc-Av3JukOWfsMpc3KP4wZraIYU2sn9Q_Lco1Vw.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138135,
+   "text": "🔴این ویدیو رو یادتونه؟!\n حالا مادر جاویدنام سیدمهدی حسینی با گذشت یکسال هنوز نمیدونه رژیم ج.اسلامی بچه‌شو کشته و فکر میکنه زنده‌ست ! \n\nچون بیماره زمان سوگواری گویا منزل یکی از بستگان بوده تا بهش شوک وارد نشه و تمام این مدت این خبر رو بهش ندادن.\n\n‌",
+   "has_video": true,
+   "date": "2027-01-01T12:15:05+00:00",
+   "views": "923",
+   "url": "https://t.me/dakke_khabari7/138135",
+   "images": []
+  },
+  {
+   "id": 138134,
+   "text": "🔴فرزندان فیدل کاسترو در میامی زندگی می‌کنند.\nفرزندان مادورو در فرانسه.\nفرزندان هوگو چاوز در نیویورک.\nفرزندان لوپز اوبرادور در آمریکا و اسپانیا.\n\nهیچ‌کدام در آن کشور شگفت‌انگیزی زندگی نمی‌کنند که پدرانشان بر آن حکومت می‌کردند.\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T12:15:05+00:00",
+   "views": "907",
+   "url": "https://t.me/dakke_khabari7/138134",
+   "images": []
+  },
+  {
+   "id": 138133,
+   "text": "آدمِ باهوش کیه؟\nاونیه که انعطاف‌پذیره!\nاونیه که اگه دید زندگیش طبقِ برنامه‌ریزیاش پیش نرفت، بلده سریع یه برنامه‌ی جدیدِ جایگزین بریزه، نه که بشینه غصه بخوره و ننه‌من‌غریبم بازی دربیاره که چرا دنیا بر اساسِ تصوراتِ من کار نمی‌کنه!\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T12:15:05+00:00",
+   "views": "907",
+   "url": "https://t.me/dakke_khabari7/138133",
+   "images": []
+  },
+  {
+   "id": 138132,
+   "text": "🔴می‌دونستین که عراق در جنگ با ایران؛\n\n ۶۵ بار مدارس ایران رو بمبارون کرد و جمهوری اسلامی به عراق، گاز و برق مجانی داد؟!\n و حتی توی عراق مدرسه هم ساخت؟!\nو حتی شب‌ها وسط میدون پرچم عراق میچرخونن ؟!\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T11:05:44+00:00",
+   "views": "1.23K",
+   "url": "https://t.me/dakke_khabari7/138132",
+   "images": []
+  },
+  {
+   "id": 138131,
+   "text": "🔴استانداری هرمزگان:\n\n صدای انفجار ظهر امروز در بندرعباس ناشی از شلیک نیروهای خودی به سمت تنگه هرمز بوده و هیچ اصابتی در بندرعباس رخ نداده است\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T11:05:44+00:00",
+   "views": "1.21K",
+   "url": "https://t.me/dakke_khabari7/138131",
+   "images": []
+  },
+  {
+   "id": 138130,
+   "text": "🔴نشان پیشنهادی برای عفو بین‌الملل!\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T11:05:44+00:00",
+   "views": "1.21K",
+   "url": "https://t.me/dakke_khabari7/138130",
+   "images": [
+    {
+     "src": "media/tg/138130_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/eHKHnJUO5caFuMonOZsLDFaOr4XocJrqVULS0_qNatxQ_D-Ef_fn20337hAfQbLOfJApANwDfEPi-FIcSkrn5jBKYAGjCg7-Q-ohjiuedWX64B3mBsLbqqDkFubkSwIkIvT6i-C2cMooP1rrOy6908hRzDy3hH9rSU-TF4t6-oKRz-lBj1t3rKm-uewKyZcijPFjo_EKcAk_X92JZnVHW886EMb93wikQnzbKzO7EaIq0ch0idHpZ1GFT51ZMBzzLQ8HbNIhTQSSvMf9_3IPxVB3myuSMkbarTV8lBU1FABYsym4uC0lnHNCKl-wBwzflEpjYKfrJCpoQVirZGDSxA.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138129,
+   "text": "🔴سازمان عفو بین‌الملل سال ۲۰۲۶ را «سال اعتراضات» نام‌گذاری کرده است.\n\nدر ۱۰ اسلاید منتشرشده، حتی یک عکس هم با عنوان اعتراضات ژانویه ۲۰۲۶ ایران مشخص نشده است. اعتراضاتی که به مرگبارترین کشتار ایرانیان در تاریخ معاصر منجر شد.\n\nنام مکزیک دو بار آمده، اما نام ایران حتی یک بار هم ذکر نشده است.\n\nروی جلد نوشته شده: «حقوق بشر برای همه است؛ در همه‌جا و همیشه.»\n\nپس دهها هزار ایرانی کشته شده در خیابانها چی؟ اونهمه خون ریخته شده کف خیابانهای ایران رو ندیدید؟\n\n‌",
+   "has_video": true,
+   "date": "2027-01-01T11:05:44+00:00",
+   "views": "1.18K",
+   "url": "https://t.me/dakke_khabari7/138129",
+   "images": []
+  },
+  {
+   "id": 138128,
+   "text": "#ارسالی\n\n🔴عده ای میگن آمریکا دیشب و امروز حمله نکرده و سنتکامم گفته ما نزدیم…\n\nخب واضحه آمریکا می‌خواد اینقدر اینجوری حمله کنه تا ایران واکنش بده و حمله کنه که هم ترامپ بهونه خوبی برای حمله گسترده تر داشته باشه توی این شرایط که کنگره افتاده دست دموکرات ها و هم اجماع جهانی بزرگ‌تری برای حمله به ایران و باز کردن تنگه هرمز شکل بگیره همونطور که الان کشور های حاشیه خلیج فارس و حتی کشور های دیگه مثل کره جنوبی گفتن به آمریکا در حمله به ایران کمک می‌کنیم!\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T11:05:44+00:00",
+   "views": "1.13K",
+   "url": "https://t.me/dakke_khabari7/138128",
+   "images": []
+  },
+  {
+   "id": 138127,
+   "text": "🔴تا الان صدای ۴ انفجار سنگین تو بندر عباس گزارش شده \n\nاین وریا و اون وریا همگی گردن گیرشون خراب شده و میگن ما که صدا نشنیدیم.\n‌",
+   "has_video": false,
+   "date": "2027-01-01T09:16:48+00:00",
+   "views": "1.58K",
+   "url": "https://t.me/dakke_khabari7/138127",
+   "images": []
+  },
+  {
+   "id": 138126,
+   "text": "🔴 طبق گزارش کاربران، اینترنت به شدت ضعیف شده و عملا فرقی با قطعی نداره!\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T09:13:09+00:00",
+   "views": "1.57K",
+   "url": "https://t.me/dakke_khabari7/138126",
+   "images": []
+  },
+  {
+   "id": 138125,
+   "text": "🔴 فوری و رسمی:\n\nانفجارهای سنگین در بندرعباس، قدرت و میزان انفجارها دو برابر دیشب گزارش بده.\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T09:13:09+00:00",
+   "views": "1.58K",
+   "url": "https://t.me/dakke_khabari7/138125",
+   "images": []
+  },
+  {
+   "id": 138124,
+   "text": "🔴پزشکیان: \nاز کشورای همسایه خواستیم بهمون گاز بدن ولی قبول نکردن. بهشون گفتیم بابا بی انصافا پولشو بهتون میدیم اما بازم قبول نکردن. حتی حریم هوایی‌شون رو روی ما بستن.\nدومین منبع گازی جهان داره از کشورهای دیگه برای گاز التماس میکنه. مثل سریال‌های طنزه.\n‌",
+   "has_video": true,
+   "date": "2027-01-01T08:46:01+00:00",
+   "views": "1.67K",
+   "url": "https://t.me/dakke_khabari7/138124",
+   "images": []
+  },
+  {
+   "id": 138123,
+   "text": "🔴 سردار جعفری:\n\nمجتبی خامنه‌ای‌ نماینده خدا بر روی‌ زمین و برگزیده مستقیم خدا برای رهبری جمهوری اسلامیه.\n\n‌",
+   "has_video": true,
+   "date": "2027-01-01T08:46:01+00:00",
+   "views": "1.57K",
+   "url": "https://t.me/dakke_khabari7/138123",
+   "images": []
+  },
+  {
+   "id": 138122,
+   "text": "🔴خبرنگار آکسیوس:\nوزیران خارجه قطر، ترکیه، عربستان سعودی، مصر و پاکستان قصد دارند روز یکشنبه به تهران سفر کنند و در گفت‌وگو با مقام‌های ارشد ایران برای شکستن بن‌بست مذاکرات میان آمریکا و ایران تلاش کنند.\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T08:46:01+00:00",
+   "views": "1.52K",
+   "url": "https://t.me/dakke_khabari7/138122",
+   "images": [
+    {
+     "src": "media/tg/138122_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/CDtuQW7r5ETkQjqUzy3vWNHUg5XHuZ1y3RkVg_-YdE2YEmDkGNxP1Tprv1Xe4P5Vi9DC53lT7_1nlSKtGD2CVMkhRri4kzgz3ybeg_XVcqxCDaKvXn9e376tHK6TYlEUEfnHUBPiMgqyOiZbFVbeeBxjupwqsRi4mBwjlkius0w-DE31DwoTIQd_ozxPbMeSWj6c3lJkA8hJRWEXbVNY5ePVe7oxOtY07-5ofSpzx3Tt3tRJWASMv1MfeJNgUFswdFplGMPWEWgRZn58b6jIfkQ4N0rensel59MuC-lre-xU5-w8qbC-cjqJsoHL89fV5qKuSLmiNEh49CIBv0f-lA.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138121,
+   "text": "🔴رئیس پیشین موساد : طرح ما برای سرنگونی حکومت ایران اگر طبق برنامه اجرا می‌شد به نتیجه می‌رسید، و هنوز هم می‌تواند موفق شود\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T08:46:00+00:00",
+   "views": "1.45K",
+   "url": "https://t.me/dakke_khabari7/138121",
+   "images": []
+  },
+  {
+   "id": 138120,
+   "text": "🔴چین هم رسماً اینطوری وارد سال 2027 شد.\n\n‌",
+   "has_video": true,
+   "date": "2027-01-01T08:46:00+00:00",
+   "views": "1.46K",
+   "url": "https://t.me/dakke_khabari7/138120",
+   "images": []
+  },
+  {
+   "id": 138119,
+   "text": "🔴‌ ‌‌‏در اهواز یک حسینیه ساختند بنام حسینیه شهدای شمخانی، مداح هم فقط برای شمخانی مداحی می کند! \n\n‏حواستون باشه یهو دیدید  «امام زاده شمخانی» اقتتاح شد!\n\n+الان میشه فهمید این همه امام و امامزاده در شیعه چطور از زمین سبز شدند.\n‌",
+   "has_video": true,
+   "date": "2027-01-01T08:46:00+00:00",
+   "views": "1.35K",
+   "url": "https://t.me/dakke_khabari7/138119",
+   "images": []
+  },
+  {
+   "id": 138118,
+   "text": "🔴‌ ‌‏میرباقری: \n\nالله‌اکبر ❌الله‌اکبر ❌ الله‌اکبر\n\nامام خامنه‌ای با غنی سازی ۹۰٪ و خروج از NPT موافقت کردند\n\n\n+ منظورش از امام، مقواست؟\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T08:46:00+00:00",
+   "views": "1.39K",
+   "url": "https://t.me/dakke_khabari7/138118",
+   "images": [
+    {
+     "src": "media/tg/138118_0.jpg",
+     "remote": "https://cdn5.telesco.pe/file/PIPPdZdiP-rezH6S1WD-NBZ1mgX1Ph8RRWtz4cGNYrwKsRxEHmG5lqxX22uagLlRAVyrgUhJl7pa_a0k_oSGTUsJrO94nfBrnV19yqQqRHbJhmqxMO-ASWg9pWyu7ECsComa3eSZG_LTVLEmxVDUIy7zWwHyg-GtTjoU5ir4xpLe_RnOrYTDXnyEWzCQfdXTr4p-J1fxXB4cQ2xlLU9ufaZkKLAfRDomvJFTnZN0F6DK9y-kEMAS7nr5cbhCSY26wIZMTtXKeCyrkB9snB_PJfDA_NheQSExS3EfWHJwS5nhPkZcOI6cOWoYhzr-TosaTYLlb4_6gIYTk1J_ph7Dfw.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138117,
+   "text": "🔴ناعادلانه ترین قوانین ایران.\n▪️دیه جنین پسر کامله ولی دیه جنین دختر نصف دیه کامله.\n▪️در جرم لـواط (رابطه جـنسی بین دو مرد)؛ مفعول اعـدام میشه ولی فاعل فقط شلاق میخوره.\n▪️اگه پدری فرزند خودش رو بکشه اعـدام نمیشه ولی مادر ممکنه اعـدام بشه.\n▪️اگه زن خیانت کنه و حتی خیانتش در دادگاه هم ثابت بشه بازم میتونه همه مهریه‌ش رو بگیره.\n▪️در صورت فوت پدر قبل از پدربزرگ؛ دیگه به نوه ارث نمیرسه.\n‌",
+   "has_video": false,
+   "date": "2027-01-01T08:46:00+00:00",
+   "views": "1.36K",
+   "url": "https://t.me/dakke_khabari7/138117",
+   "images": [
+    {
+     "src": "media/tg/138117_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/WYLWRCoQaaMNkUa4yTmUreXG7mHqzzyuGqIdGZgK_4cboRGAHft8eSbpS_ELvbbY-kBRj2H2zfPGras1XI_nBGHUIBcH5ceB6Cxb_vKm_E4Q1hhkq5wc3_T1wRbX-zopmrdGmojp_c6AecUn0W-3fs6dYDcTW0NmJUb5vPV5NMyqTZvj2NfEClJHlYnnpmsjbXpkXN765HO7iOkpVRMEfl8AdZ5YyyzXnzqghA7bx3q3SnIEejXeDCOFfoSEUyyeSzQTNn6Rd-2XKQerZu6aBb5_SHrdWqUtLLB9B9w6Kz7xEg261p95DgSU4u61gFg09WEUG9gBhUi4roR7vL3Vzg.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138116,
+   "text": "🔴سر ساقی سلامت.\n\nبیشترین نقش رو در پیروزی‌های عرازش ساقی‌ حلال‌خورشون داره .\n\n‌",
+   "has_video": true,
+   "date": "2027-01-01T06:04:42+00:00",
+   "views": "1.74K",
+   "url": "https://t.me/dakke_khabari7/138116",
+   "images": []
+  },
+  {
+   "id": 138115,
+   "text": "فارس بت💎\nسایتی منحصربفرد و پر آپشن💎\n@FarsBetIr\n@FarsBetIr",
+   "has_video": false,
+   "date": "2027-01-01T06:04:23+00:00",
+   "views": "1.65K",
+   "url": "https://t.me/dakke_khabari7/138115",
+   "images": []
+  },
+  {
+   "id": 138114,
+   "text": "🎁 بدون واریز 🟥🟥 میلیون تومان از فارس‌بت جایزه بگیر! 🔥🤩\n\n📋 شرایط استفاده از شرط رایگان :\n\n1️⃣ حداقل تعداد انتخاب‌ها در هر شرط میکس: ۱۰ انتخاب\n2️⃣ حداقل ضریب هر انتخاب: ۱.۴\n3️⃣ حداکثر مبلغ دریافتی از شرط رایگان: ۵۰,۰۰۰,۰۰۰ تومان\n4️⃣ شرط رایگان فقط برای مسابقات فوتبال و رویدادهای مشخص‌شده قابل استفاده است.!\n\n🔴 فارس‌بت؛ هیجان در هر انتخاب!\n\n 🔹ورود به سایت: 👇\n✅ https://www.farsbet.com/fa/\n\n🌐 کانال رسمی ما: 👇🅰r11\n✅ https://t.me/FarsBetIr",
+   "has_video": false,
+   "date": "2027-01-01T06:04:22+00:00",
+   "views": "1.65K",
+   "url": "https://t.me/dakke_khabari7/138114",
+   "images": [
+    {
+     "src": "media/tg/138114_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/Zp8qPar__MceIB45FxEgF9u-UWwx7tCenWujfJxpVrUizQomahOmCjcz1AIweDm6FjM-35KY9SY5ZUuDv1MZw_gkRI93fDq1kHZ554nsU5VPAr9AnIzIp-sEcFfahdTnYFeDNNGhmHOcDeSMxYFQ0yOrc4wy9tILzBJ3GCLU71GeE_t9tK--WH5HFiKx6IUfY4ZwqEyLfjEgciAoWVZafnIsWagjoWYiQM1pXuCVmVGH4fGsaofz6AdaiiEUtbJY0iOvBcDvCkWsT_lVAq241IWvQxVIvfpI2yRA9gunFUxvIJCYihmSXRADgaVtsTZa5y8d7V8jwM_ElCwPScVvCg.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138108,
+   "text": "🔴همچی به تمدن نیست، به اینه که الان کجای دنیایی؛\n\n\nدرحالیکه ما داریم توی تورم ۳ رقمی دست و پا میزنیم؛ اونور خلیج فارس یعنی توی دبی امارات🇦🇪 سال نو میلادی رو اینطوری جشن گرفتن.\nیه دریا بینمونه ولی یه دنیا فاصلمونه.\n‌",
+   "has_video": true,
+   "date": "2027-01-01T06:04:02+00:00",
+   "views": "1.57K",
+   "url": "https://t.me/dakke_khabari7/138108",
+   "images": []
+  },
+  {
+   "id": 138107,
+   "text": "🔴امروز صبح حوالی ساعت ۳ بامداد صدای انفجارهای شدیدی در بندرعباس به گوش‌ رسید.\n▪️استانداری هرمزگان: نمیدونیم صدای چی بود ولی حمله ای بهمون نشده.\n▪️سنتکام: ما حمله‌ای نکردیم. اطلاعی نداریم.\n▪️ترامپ: از انفجارهای دیشب اطلاعی ندارم. اصلا من اگه بخوام حمله کنم قبلش نمیگم ولی فکر نمیکنم حمله قریب الوقوعی به ایران در کار باشه!\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:02+00:00",
+   "views": "1.51K",
+   "url": "https://t.me/dakke_khabari7/138107",
+   "images": [
+    {
+     "src": "media/tg/138107_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/APcbSB_6A5K97u6EKJqxCqkVK_2pqdw8273KSDVNyZmmJL3Bykm3S0P3CFwAjWXs6JLyj41gSus-BYQ5V9XdS-I-Qss_5YMAHr5m7XOQCF6fC7t8WnhrmZIQSXuvII7BTGQg0U_w0vmKig05mvFMIKFmzG6XOvUGN9_8lxTDWEe8nPUzINQu71AnZKd1QAgSNa7_pX4RWO1Csd2nZcU9n2NXuKjUoJlqmgWp8btozXQMnYMwClPnow3g2_F-rXjlaZokk4xqrDBz1HtwLC4HsuIJVB-tY09akDhyMJznNM2CxV_OUxNiuwmUUcBgGzrA9aAvPQJU2F7yZgJ7RoJT0Q.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138106,
+   "text": "🔴حالا که داریم به لحظات قطع اینترنت نزدیک میشیم؛ تاریخ دلیت اکانت خودکار تلگرامتون رو در صورت آنلاین نشدن چک کنید که حتما روی بیشتر زمان یعنی ۲۴ ماه باشه تا اگه اینترنت مدت زمان زیادی قطع بود اکانتتون دلیت نشه.\n▪️زبان فارسی: تنظیمات - حریم خصوصی و امنیت - حذف اکانت در صورت عدم فعالیت - ۲۴ ماه\n▪️زبان انگلیسی: Settings -  Privacy and Security - Delete My Account If Away For - 24 months",
+   "has_video": false,
+   "date": "2027-01-01T06:04:02+00:00",
+   "views": "1.54K",
+   "url": "https://t.me/dakke_khabari7/138106",
+   "images": [
+    {
+     "src": "media/tg/138106_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/Nmv-d55emwVVduHcLQFkv25FXbiadDyHaId0c6T-Qb2dRvQ7d7Or4xWNcvg2LhQaJGf4l0TITWHiny-O8kY66HsYDLcMXAV4eVyp5zKCDln010ROZP3OBZ5PYTD1pqkSsvxXspIG2QeuxBI8cIsHMBFCDJ2DiDe8JE14wmhtJBcNWpnc4b6J5XVoMSw6iRgkOhE-5mpnXQKLwOK2IdUlNhxXpKUijIkLe2EppVkMJ0HpxhE2i9waqU2uj3z-enmSvJaQvqfW1GwgWieD52Blh9PbQesJQhqZMe_wCU42q0lk6WTMQTsWYMFd2DaSWHutK0hUhCLzDRtb2dcIkwXkIw.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138103,
+   "text": "🔴فرناز فصیحی مدعی شد که سردار مشروعی‌فر فرمانده یگان ولی‌امر و مسئول حفاظت از رهبر از ۹ اسفندماهه که توی بازدداشته.\n\n‌",
+   "has_video": true,
+   "date": "2027-01-01T06:04:02+00:00",
+   "views": "1.57K",
+   "url": "https://t.me/dakke_khabari7/138103",
+   "images": [
+    {
+     "src": "media/tg/138103_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/ix889u3oCrdDecuoWnqJeH91YdDC7CKdnx3xTE4B9DgMx6xxURtF_85Stgtxj7Eu9wS7FGeW9XTfRlmXj673v1JTn7xWeMfm7NDvcY7fvKN2meF1yo3Wa_7gkCFQxeB0KMLY0NrOVGQFdVCLI9ZZdZKOvABNjSXHevaoDpsqeghxS4DUMlqZYy5V4HVD7mn2BzcuYO-CIsjYrAAE1IV4OAkZZslyneRAaGt3Da2bNP9NQOQK-QR7oIq5ugsOYtCyUmGppG6sVOFDfv6AHD_krq6PPo-aXaMseO9YXVJ2VjQacGKx9oKVgoKPGk0es9rHiJU0uTt6qCsyw5GXC4WoZg.jpg"
+    },
+    {
+     "src": "media/tg/138103_1.jpg",
+     "remote": "https://cdn4.telesco.pe/file/UdZ-eibh-XjsalaH3sBj1jWJ-EeGaBM6z9MA4KtLgB3z1Biw9ppquvH7cJZ9X0RwFRDxuUs5q0lVoi4Xj5wNUKAdNrXCy5EC-QBoHuIp88kkQx6JFR_iBy7C1c8T8dkhJJcavqrINN1tGrYg_j3MZ8c2D1rya0SWWgeQt13SAKzSq_TWah7DeDZfqDk602pmRXBTKUsdiWVbg_Id5__oVMUdWUzC-RfiGCtn-rZImPrTUOzeaPw-bKSjasjJyuSaGfND8bZEfpnvbDWa_EWBZSRpJicSxd1m1UP1Kyqwvgf--6xNUkV2rO3nu2U-TRHvpfb743cD1GwidTNmy8eMcQ.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138102,
+   "text": "🔴✍سال نو میلادی مبارک \n\n🎄فرارسیدن سال جدید میلادی رو به همه مخاطبان به ویژه هموطنان مسیحی تبریک میگیم و امیدواریم سال ۲۰۲۷ سالی همراه با اتفاقات خوب و تغییرات بزرگ برای مردم و کشورمون باشه🙏❤️\n\nنماد سال ۲۰۲۷ بز هست که هر ۱۲ سال تکرار میشه و نماد آرامش، خلاقیت و مهربانی است.\n\n\nآرام ، مهربان ، امیدوار و صبور باشید❤️\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.53K",
+   "url": "https://t.me/dakke_khabari7/138102",
+   "images": [
+    {
+     "src": "media/tg/138102_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/pCRYLFpD09XuQR_oLiR8xaLCrzqAqVQCvNbm_J1uZZz3a2d6aDh4lchsJEcP67G9SIrdDIpOMKl4i8KUSXqTMOELwBNdEpdJE4GAOhRY7sNGnlTcuicw21BNxTaDTLGKrXyFe9DEg8kSgNAzXA6s1FPScBXlxPc_MfrwO-1CtlIXldvXjXVYnVZ_07-BT5uwI_tY462DDhEkJpqcVilD5LGhaJv_754ZxhZ7PuTDrpOZMUwc_pZWJd4ZPjESuQbqOtESoLMeKbmh6KPqWb8wvCwctAmz7o6Dhg0SQuCX4vbDSzvdIXtgndP5KdrMzjogckJI42LfU4InBRBEGwoOBg.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138101,
+   "text": "🔴 ترامپ روز ۸ اسفند، یک روز قبل از آغاز جنگ ۴۰ روزه:\n\nهنوز تصمیم نهایی رو درباره ایران نگرفتم.\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.44K",
+   "url": "https://t.me/dakke_khabari7/138101",
+   "images": [
+    {
+     "src": "media/tg/138101_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/bS12T_8EutQ59W9e4KoZfyRbcwwYbq-AUpYCHhlWVClPuiXZTanvl8KeGDkxic-7Rblzt4wKPeaX3VB5mBgLMBnGwiihW2CE6nBDib0MvODadtdgttEyK0cyEpYtCIKVK8w9TzGpKadQGq3bk63pbWoVLI8klfodu4pJTJ4pj5knSeWVXHvvXdH8kUUXQHwouUAJTdWr9WCBVRmBPsAvzLgrgAgOVfRowuIN059smlmv8gZJDBXkreFrca6ZOGVkXm26qs1XoDrzYwSAPk3-IIwtVAqDoTcd6qRI3xZT9AyGbkR35iJg63PloQ6pu5AFu1jfCUo4usSBXnGsacH_UQ.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138100,
+   "text": "🔴🎙خبرنگار: آیا قصد دارید دوباره به ایران🇮🇷 حمله کنید؟\n\n🇺🇸ترامپ: اگه قرار باشه همچین کاری کنم، به شما نمیگم، فعلاً حمله‌ای در شرف وقوع نیست، اما ایران داره بد رفتار می‌کنه.\n\n🎙خبرنگار: درباره گزارش‌های منتشرشده از انفجارهای امشب ایران🇮🇷 چیزی می‌دونید؟\n\n🇺🇸ترامپ: چیزی نمی‌دونم، چیزی هم نشنیدم، اونا حتی اصطلاح «آماده شلیک» من رو هم کپی کردن.\n‌",
+   "has_video": true,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.47K",
+   "url": "https://t.me/dakke_khabari7/138100",
+   "images": []
+  },
+  {
+   "id": 138099,
+   "text": "🔴همونطور که آمریکا از ۱۱ سپتامبر نگذشت،\nاسرائیل هم از ۷ اکتبر نگذشت،\nایرانی‌ها هم از جنایت ۱۸ و ۱۹ دی نمی‌گذرند.\n\n‌،",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.35K",
+   "url": "https://t.me/dakke_khabari7/138099",
+   "images": []
+  },
+  {
+   "id": 138098,
+   "text": "🔴 در پاسخ به حملات، جمهوری اسلامی به یک کشتی در عمان حمله کرد.\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.38K",
+   "url": "https://t.me/dakke_khabari7/138098",
+   "images": [
+    {
+     "src": "media/tg/138098_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/YpmzL7YZ7M5B9er7JkxpV-9YhnrQ89_Uuc1rFBV2nlUCkp-tqMbQ1D-RyZoHnYLW0QlbcbSu0pgajeWEZqRYndnUBwdCwEAdwQN6ErMIVvu2EVasXFQv3fNKGI3Y0O6p3oR4OFSuNutkAPGm82JTrKCvMeOTB7TVXOsdSKEMZM-xncRmiSixzUZPDxaE4C0phzZa03-DcpboprESoZsk9p6SRaG9rfbQwPGC3zYa5D3iwPMwN_z-5557tNC8VR3q8snUeBpH283DsTspAe3eVLb9YGrqSil3pi91f0EyTJkzI_zPkivu3FcJq0zxsr3aiSsCemguQL562lVf_8zgUg.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138097,
+   "text": "‌\n📢🚩 یک مقام آمریکایی:\n\nما حملاتی را علیه ایران انجام نداده‌ایم.\n\n\n🖍 به احتمال زیاد حملات دیشب توسط امارات انجام شده است.\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.48K",
+   "url": "https://t.me/dakke_khabari7/138097",
+   "images": []
+  },
+  {
+   "id": 138096,
+   "text": "🔴کاهش شدید سرعت اینترنت در ایران \n\n\n۱. کاربران در ایران با کاهش سرعت اینترنت مواجه هستند.\n\n۲. بسیاری از روش‌های دور زدن سانسور / برنامه‌های VPN به شدت کند یا غیرقابل اتصال شده‌اند.\n\n۳. سامانه ملی پرداخت کارتی (شاپرک) در برخی شهرها کند و از سرویس خارج شده است.\n\nتمام موارد ذکر شده در استان‌های جنوبی شدیدتر است.\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.52K",
+   "url": "https://t.me/dakke_khabari7/138096",
+   "images": []
+  },
+  {
+   "id": 138095,
+   "text": "🔴تحرکات و نقل و انتقالات تسلیحاتی همچنان در سراسر کشور ادامه دارد\n\nجابه‌جایی موشک خیبرشکن، با اسکورت ۴ خودروی گروه تروریستی سپاه پاسداران، در حال حرکت در بزرگراه رسالت شرق\nتهران، استان تهران \n\n‌‌",
+   "has_video": true,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.36K",
+   "url": "https://t.me/dakke_khabari7/138095",
+   "images": []
+  },
+  {
+   "id": 138094,
+   "text": "🔴 بمباران لانچرهای سپاه  پاسداران در بندر عباس\n\n‌",
+   "has_video": true,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.36K",
+   "url": "https://t.me/dakke_khabari7/138094",
+   "images": []
+  },
+  {
+   "id": 138093,
+   "text": "🔴تحلیلگر عرب:\n\nبرداشت من از رویدادها\n\nجنگ با ایران سحرگاه شنبه آغاز خواهد شد …\nجنگ چند روز ادامه خواهد داشت …\nبیشتر رهبران ایران کشته می‌شوند یا ناپدید می‌شوند …\nیک رهبری متحد از اپوزیسیون قدرت را به دست می‌گیرد …\nحوثی‌ها و حزب شیطان فرو می‌پاشند …\n\nعصر تازه‌ای از ثبات و رشد و شکوفایی در لبنان و یمن و عراق آغاز می‌شود.\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.39K",
+   "url": "https://t.me/dakke_khabari7/138093",
+   "images": [
+    {
+     "src": "media/tg/138093_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/q0QoJLd0Me0qTPAOFOgh8M9zkyYQzYvijz9kGLDw-UmZLafp6WOl6mBfCrPulak5NIZzwzR-KmdGXxZcUNasLzgIV3D9EsZ_BsKPDabvyHJ3VUCgK2Nij4fRhKL29SYfSeqY9lYp6oZY6N_Mwm50O2JKF7EsqqJ7xiaZo-YPDq5PQaODM-f7u0KZynetDTtYVfwZgzNxebBVy502M6sMoTOHV16eoCR7r-d_-kT8mY252zapw0SyfagPcsQGhzVnreYLxSinaDsHD1M5LWaDZbkGYL_ewX30rYRywaN0wBDvyTNP4R-7Ju3W9tZGHizdSuhfYCeP-yei-GxW-YA_sA.jpg"
+    }
+   ]
+  },
+  {
+   "id": 138092,
+   "text": "🔴 نتانیاهو: فکر می‌کنم ترامپ را قانع کردم که جمهوری اسلامی باید سرنگون شود.\n\nتنها راه پایان دادن به این مسئله برای همیشه، سرنگونی رژیم است. هیچ راه دیگری وجود ندارد\n\n‌",
+   "has_video": true,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.34K",
+   "url": "https://t.me/dakke_khabari7/138092",
+   "images": []
+  },
+  {
+   "id": 138091,
+   "text": "🔴از ۲۰۲۷ فقط یه خبر فوری می‌خوایم؛\n\n «جمهوری اسلامی سقوط کرد.»\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.39K",
+   "url": "https://t.me/dakke_khabari7/138091",
+   "images": []
+  },
+  {
+   "id": 138090,
+   "text": "🔴سنتکام:\n\nامسال ۴۷۵ میلیون دلار ارز های دیجیتال جمهوری اسلامی مربوط به بانک مرکزی رو توقیف کردیم.\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.46K",
+   "url": "https://t.me/dakke_khabari7/138090",
+   "images": []
+  },
+  {
+   "id": 138089,
+   "text": "🔴تقوی‌نیا، کارشناس صداوسیما:\nضدِانقلاب هوش شیطنت به سرش نزنه، تفنگ‌ها چرب و آماده شده!\n\n‌",
+   "has_video": false,
+   "date": "2027-01-01T06:04:01+00:00",
+   "views": "1.52K",
+   "url": "https://t.me/dakke_khabari7/138089",
+   "images": []
+  },
+  {
+   "id": 138088,
+   "text": "گوش کن!\nزمزمه‌ای از راه می‌رسد، \nپرنده‌ای از ميان حجم سرد برف\nراه می‌گشايد و می‌آید. \nمسیح دوباره ظهور خواهد کرد.\n\nسال نو میلادی بر یاران عیسی مسیح فرخنده باد.🎄\n\nصبح بخیر 💫",
+   "has_video": false,
+   "date": "2027-01-01T05:30:10+00:00",
+   "views": "1.62K",
+   "url": "https://t.me/dakke_khabari7/138088",
+   "images": [
+    {
+     "src": "media/tg/138088_0.jpg",
+     "remote": "https://cdn4.telesco.pe/file/hR8NmCL2GO_Nv8eOJe3jGD9FIGFSHkCI5jrLMjvE8fwRlpyl2hjpnwEwcYTwcGZa-9acOwek0sr6nF7KkhqFeZhMETP3mVjFN6240sM9WuRoU696HJL7wbt1DUTwKJ-sPVJZ4likadOwbFs75MRcRpzJRGcw24gd4iBhUTBQXt6Izv0thd0QNZfmXxXNf94pYY3CwJSYsF3XzjqFNlqpzl-enRZ_o7PIZcz7E-cGary0NDi8U_hfk1pVdPgsUZ25ceDYlgBnUuxRymjIm93GlYlemkpgvnHesgwxLV8iVLhLE7b6_G6olk6ecNdDNJycJ_EDVpVF391v9HoEw1DCgw.jpg"
+    }
+   ]
+  },
   {
    "id": 138087,
    "text": "بهترین بونوس‌ ها\nبهترین آفرها\n بهترین جوایز فقط در فارس بت ❤️\n🌐 @FarsBetIr\n🌐 @FarsBetIr",
    "has_video": false,
    "date": "2026-12-31T20:20:27+00:00",
-   "views": "1.28K",
+   "views": "2.03K",
    "url": "https://t.me/dakke_khabari7/138087",
    "images": []
   },
@@ -18,7 +488,7 @@
    "text": "🟥🟥🟥 بازگشت نقدی در شرط‌بندی ورزشی فارس بت! ⚽️💰\n\n⚡️ دیروز در پیش‌بینی‌های ورزشی موفق نبودی؟ نگران نباش! بخشی از پولت رو پس بگیر و دوباره شانس خودت رو امتحان کن!\n\n 🎁 🟥🟥🟥  شرط رایگان \n💰 حداقل مبلغ: 🟥 میلیون تومان\n\n🚀 با فارس بت، هر شرط ناموفق می‌تونه شروع یه فرصت تازه باشه!\n\n🌐ورود به سایت:👇 🅰10\n🆗 https://www.farsbet.com/fa/\n\n🌐 کانال رسمی ما در تلگرام: 👇\n🆗 https://t.me/FarsBetIr",
    "has_video": false,
    "date": "2026-12-31T20:20:27+00:00",
-   "views": "1.27K",
+   "views": "2.13K",
    "url": "https://t.me/dakke_khabari7/138086",
    "images": [
     {
@@ -32,12 +502,12 @@
    "text": "🔴خبرنگار کانال ۱۴ اسرائیل: ترامپ توی جلسه امروز به مشاوراش گفته میخواد جمهوری اسلامی رو سرنگون کنه و کار رو یکسره کنه!\n ‌",
    "has_video": false,
    "date": "2026-12-31T20:18:20+00:00",
-   "views": "1.29K",
+   "views": "1.98K",
    "url": "https://t.me/dakke_khabari7/138085",
    "images": [
     {
      "src": "media/tg/138085_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/hzK9xIKjXIxsOqgDyDPp_ooniRwOp2Wh9T_CpvJzxA1oQNuucLh1_IKaKBZxlODYBk1AhEGStgtYTT-js3UX3USJttCB3ATAjIJgynZwOZmTwmeVvzawvTP3CDgIRy088-p7mF-bMNa8rYC4DwyPpaRRXCxlaaFwut7iCOmf7k0-I0bHMQbGoX-uvssZX6802YuihRg6cbIxtAdKvDqX1Rmqx9-U8aUvKbqSwVm9S_zM5w7YIWyEb68pHcZ0v1Qip3rEP-3o0Si0-zbpG1YZQu4m7opSj2l4YvULhX_XQAUUp3q20LC-dXIObwPxJPNCaR5axmzVSshs4y2TRBUICQ.jpg"
+     "remote": "https://cdn4.telesco.pe/file/MkN95Dy-RHcmQCuPUKJk4ojFyuBFwYppoOxaK4EPnWrNqX8q3Z1xh4DMTTViNwui9Vj1GMX2AIFBkHKSPklcQRWoB40tnYzTQTz7d1HSCL02MZBwvCXpdabjnLb1BEdw4l4bV8IQu1AQ0TkQ3Pjej-_KwsIMf_V7ejS3P6oCngCsPMFeQGxigIt3nfRIcKwnqCy68Sy6_DaBQXLjAIOfCB4guAAf51fB-iOCqJjvZvdZGWuKIx6KPmr8jWx1jwdWMq9gB9whJJXMb9xnSRo6fqcrifLeDeujbxAdKeF3WWQCZ9jNByDKD0ShH77k6D_pzz9Yahy2YNUzWDz5wk8XAA.jpg"
     }
    ]
   },
@@ -46,7 +516,7 @@
    "text": "🔴روزنامه الجریده کویت گفته وزرای خارجه قطر، ترکیه، پاکستان، عربستان و مصر یکشنبه هفته آینده میان تهران تا برای توقف جنگ ایران و آمریکا گفت‌وگو کنن. \n\n‌",
    "has_video": false,
    "date": "2026-12-31T20:18:19+00:00",
-   "views": "1.27K",
+   "views": "1.93K",
    "url": "https://t.me/dakke_khabari7/138084",
    "images": []
   },
@@ -55,7 +525,7 @@
    "text": "🔴برید کنار ترامپ اومد : ایالات متحده به شکلی که هرگز پیش از این نبوده، پیروز می‌شود!\n\n‌",
    "has_video": false,
    "date": "2026-12-31T20:18:19+00:00",
-   "views": "1.28K",
+   "views": "1.94K",
    "url": "https://t.me/dakke_khabari7/138083",
    "images": [
     {
@@ -69,7 +539,7 @@
    "text": "🔴توییت دیوید کیس:\n\nبگذارید فقط بگوییم که دلم نمی‌خواهد امشب در اصفهان باشم\n\n‌",
    "has_video": false,
    "date": "2026-12-31T20:18:19+00:00",
-   "views": "1.25K",
+   "views": "1.91K",
    "url": "https://t.me/dakke_khabari7/138082",
    "images": [
     {
@@ -83,7 +553,7 @@
    "text": "🔴🇮🇱خبرنگار اسرائیلی:\n\nوضعیت قرمز است/ در شرایط سانسور نظامی قرار داریم\n\n‌",
    "has_video": false,
    "date": "2026-12-31T20:18:19+00:00",
-   "views": "1.2K",
+   "views": "1.89K",
    "url": "https://t.me/dakke_khabari7/138081",
    "images": [
     {
@@ -97,7 +567,7 @@
    "text": "🔴اسرائیل به فارسی:\n\nامروز آخرین روز سال میلادی ۲۰۲۶ است؛ سالی پر ماجرا!\n\nایران عزیز، برای سال ۲۰۲۷ آرزو می‌کنیم که سهمت از روزگار، آزادی باشد، از زندگی، شادی و از جهان، صلح و دوستی.\n\nبیش از ۲۵۰۰ سال است که داستان دوستی ایرانیان و یهودیان نوشته شده. دوستی‌ که از زمان کوروش بزرگ آغاز شد و از فراز و نشیب‌های تاریخ عبور کرد.\n\nکاش سال جدید، سال دیدار دوباره باشد. سالی که از تهران تا تل‌آویو، به‌جای فاصله‌ها، از دوستی‌ها حرف بزنیم و تنها بحران روابط ایران و اسرائیل این باشد که چه کسی ته‌دیگ آخر را برداشته!\n\nبه امید روزی که آزادی در ایران دیگر یک آرزو نباشد، بلکه بخشی از زندگی روزمره باشد.\n\nسال نو میلادی مبارک، مردم عزیز ایران! 🇮🇱❤️\n\n‌",
    "has_video": false,
    "date": "2026-12-31T20:18:19+00:00",
-   "views": "1.2K",
+   "views": "1.98K",
    "url": "https://t.me/dakke_khabari7/138080",
    "images": [
     {
@@ -111,7 +581,7 @@
    "text": "🔴 وزیر امور خارجه طالبان:\n\n«به آمریکا می‌گوییم: بیایید، و با هم صفحه‌ای جدید را در روابطمان آغاز کنیم، دورانی که جنگ در آن به پایان برسد.\n\nزمان آن فرا رسیده است که جنگ‌ها به پایان برسند، و زمان آن فرا رسیده است که ما روابط اقتصادی و سیاسی خود را برقرار کنیم.»\n\n‌",
    "has_video": false,
    "date": "2026-12-31T20:18:19+00:00",
-   "views": "1.16K",
+   "views": "1.95K",
    "url": "https://t.me/dakke_khabari7/138079",
    "images": [
     {
@@ -125,7 +595,7 @@
    "text": "🔴رهبر چین الان در پیامی بی سابقه از شهروندان تایوان خواست روابط مسالمت‌آمیز میان دو سوی تنگه تایوان را تقویت کنند و در آرمان بزرگ اتحاد مجدد سرزمین مادری مشارکت کنند این اولین تلاشXI برای جلب حمایت افکار عمومی تایوان قبل از جنگ احتمالی‌ست.\nایندیپندنت، هفته پیش گزارش داده چین در حال توسعه توان نظامی خود برای حمله احتمالی به تایوانه و سال ۲۰۲۷ به‌عنوان یکی از نقاط عطف برنامه‌های نظامی پکن مطرح شده!\n\n‌",
    "has_video": true,
    "date": "2026-12-31T17:31:02+00:00",
-   "views": "1.85K",
+   "views": "2.24K",
    "url": "https://t.me/dakke_khabari7/138078",
    "images": []
   },
@@ -134,7 +604,7 @@
    "text": "🔴خرابهٔ جنگ نیست، خرابه‌های «بازار رشت» است که جمهوری ‌اسلامی دیماه با مردمش سوزوندش و هرکی خواست فرار کنه رو با دوشکا به رگبار بست... \n\n‌",
    "has_video": true,
    "date": "2026-12-31T15:26:12+00:00",
-   "views": "2.08K",
+   "views": "2.39K",
    "url": "https://t.me/dakke_khabari7/138077",
    "images": []
   },
@@ -143,7 +613,7 @@
    "text": "اگه هرشب با ۵۰۰ تومن بیاین چنل بت ما، شبی بالای 2 میلیون تومن سود میکنید💵🙂\n\nمیگی نه؟ یه شب بیا آمار چک کن 😄\n\nفرم‌ها و لایو های مطمئن امشب فوتبال رو از دست نده!👇👇\nhttps://t.me/+laf8I3RIuq42MDk8\nhttps://t.me/+laf8I3RIuq42MDk8",
    "has_video": false,
    "date": "2026-12-31T15:25:56+00:00",
-   "views": "2.01K",
+   "views": "2.33K",
    "url": "https://t.me/dakke_khabari7/138076",
    "images": []
   },
@@ -152,12 +622,12 @@
    "text": "⁉️هنوز شانسی بت میزنی؟🅰g10\n💖 فرم ضریب 2.81 که راحت وین شد\n✈️@best_form",
    "has_video": false,
    "date": "2026-12-31T15:25:56+00:00",
-   "views": "1.99K",
+   "views": "2.28K",
    "url": "https://t.me/dakke_khabari7/138075",
    "images": [
     {
      "src": "media/tg/138075_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/gPsXSbsnXe3P4YBMKpC6-rVVJEptEiAlSx3CLQLbs9wU8ZzldcSgJ4xSK4WsK3fFYnhF1qMZuomsTsN_qDGuhQstORQgU4mj5YTM0phL6wwLcqf2zssNx_P-L26hQKPseKgQ1esB8N16lmgTwMKs_PbccvCd91UXm3a23AbZHnimaOxfb-jB7-DKfX-yLhDDVU2lmeTLl6YagWudnUrle74C_jzYyN6dbUr-bwXIR6TnJ6kcFeQVI-G45eGaRe9j1u9P8jDGPwlDozbTn6O9GgHZAkqnqkH55Is6rE9o9qJjK6AjSKguv_clXDIRycyXjEEWgyv8T3P1tdTHigGAfw.jpg"
+     "remote": "https://cdn4.telesco.pe/file/M02pWCwxpQRIFilTt0GZVtOvQQ5LFcN5bWsVNiB5DlV6iznZLZpQARMiuMTFH9Fs9lCczGS3bgBFSZovlt8VltmJwUBk6VL-X4WOywp9A5pEwFAM3fno30Tf1EzhVC1a6cGYAkOqga-UVlk_zZzy3aL8jM6TUpzh-dmMk9EUYHNirmfvMUoNIYEs2T5pluMb9FeifGXoYhOnPnx5RCfgrghVjyG0pv2-zpX9V08Obq8iyOTsZn-HMiyIrABRUTlxrWe7Aee6rpPuiHJ90rpJGs3bO1BGIHe8F5lNuxepl5tMAnpBe0Z6pOirJUnWVpyCi-FF3dVh0xiCEL9AZNPdyw.jpg"
     }
    ]
   },
@@ -166,7 +636,7 @@
    "text": "🔴سیاوش اردلان، خبرنگار BBC فارسی:\n\nبه زودی قراره فرودگاه‌های ترکیه🇹🇷 هم روی ایرانی‌ها بسته بشه، اگه برای مسافرت رفتید ترکیه، واسه برگشتتون یه فکری بکنید‌.\n\n‌",
    "has_video": false,
    "date": "2026-12-31T15:25:35+00:00",
-   "views": "1.95K",
+   "views": "2.21K",
    "url": "https://t.me/dakke_khabari7/138074",
    "images": [
     {
@@ -180,7 +650,7 @@
    "text": "🔴درحالیکه ما تو خاورمیانه داریم با حرفای تکراری ترامپ حامله میشیم\n\n تو سیدنی آمریکا، بزرگ‌ترین نمایش آتش‌بازی تاریخ تو شب سال نو انجام شد و به استقبال سال 2027 رفتن.🎆\n\nبیش از ۹ تن مواد آتش‌بازی و ۴۰ هزار جلوه نورافشانی در سراسر بندر مشهور سیدنی به اجرا دراومد....\n‌",
    "has_video": true,
    "date": "2026-12-31T15:25:35+00:00",
-   "views": "1.86K",
+   "views": "2.12K",
    "url": "https://t.me/dakke_khabari7/138073",
    "images": []
   },
@@ -189,7 +659,7 @@
    "text": "🔴مهدی هاشمی:\nاونایی که میزنن درجا آدما رو میکشن ترسو هستن. از روی ترسشونه که بی‌رحم میشن. میترسن که صدمه ببینن و به راحتی میکشن.\n\n‌",
    "has_video": true,
    "date": "2026-12-31T14:16:11+00:00",
-   "views": "2.16K",
+   "views": "2.4K",
    "url": "https://t.me/dakke_khabari7/138072",
    "images": []
   },
@@ -198,7 +668,7 @@
    "text": "فارس بت💎\nسایتی منحصربفرد و پر آپشن💎\n@FarsBetIr\n@FarsBetIr",
    "has_video": false,
    "date": "2026-12-31T14:15:54+00:00",
-   "views": "505",
+   "views": "594",
    "url": "https://t.me/dakke_khabari7/138071",
    "images": []
   },
@@ -207,12 +677,12 @@
    "text": "🎁 بدون واریز 🟥🟥 میلیون تومان از فارس‌بت جایزه بگیر! 🔥🤩\n\n📋 شرایط استفاده از شرط رایگان :\n\n1️⃣ حداقل تعداد انتخاب‌ها در هر شرط میکس: ۱۰ انتخاب\n2️⃣ حداقل ضریب هر انتخاب: ۱.۴\n3️⃣ حداکثر مبلغ دریافتی از شرط رایگان: ۵۰,۰۰۰,۰۰۰ تومان\n4️⃣ شرط رایگان فقط برای مسابقات فوتبال و رویدادهای مشخص‌شده قابل استفاده است.!\n\n🔴 فارس‌بت؛ هیجان در هر انتخاب!\n\n 🔹ورود به سایت: 👇\n✅ https://www.farsbet.com/fa/\n\n🌐 کانال رسمی ما: 👇🅰r10\n✅ https://t.me/FarsBetIr",
    "has_video": false,
    "date": "2026-12-31T14:15:54+00:00",
-   "views": "510",
+   "views": "602",
    "url": "https://t.me/dakke_khabari7/138070",
    "images": [
     {
      "src": "media/tg/138070_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/vUnDFMfnqr7LqDEwGEz2dzZ4711LRcw8bRpIo_W1VitVVburLkyoaH09L-gs_cNQ-Yb-3xOUkbxtCMLJwT-s58f93nrRRdGvT8krVenWvt5mVomzAV9dBBcjT8AXTZa8O8BilSSo9JXxV3UQt_K35WQLpYgpGKjiVV45O67A6gJ2-wRnyG8La5_KFkspWfHj9ljl-3feK9Gu-18OX-W2ALujrffyWY10oH1NOJLac4fFyyZbuuYoosqsmunHxWwB4jtcfnO5nFHeE0NFPDkBqotFHez8ZnXJtUwaJLHoBx-55lTTdfLYhgGEn1Cn_bx_FsSrO2c8BzpAbCV7z15Y_A.jpg"
+     "remote": "https://cdn4.telesco.pe/file/EpvFfU2HOeeDsB620k6V8vVcQFVWr8DjL9xzUo9jkkrKY4YfvpThduLRVOmbSyORdDcixZfseHi-py_icfFZZANPbd5huL5V0VcDGDVMxQNHvi-PSM0pQgjLxnsrgr-IdOploqGukcC_pt09HirisdOAzGGxKpyeied_eNqpkD7Zc-6NDbQSL1guqWNn7QfyUbhb_9X_zJi9WQDPALJOqELp4ZQpWfXWY_V2WXsJJQx5xvzVn_Nx1LiRzgeLFJhbbtuK5fryEZxzpzn4mseu7E7HMAwhDVXx3SHXNIuOGPGa1TARvvRvihYMe2Vbt3WDtTNlzJKGbGBzFpHmjCqHSQ.jpg"
     }
    ]
   },
@@ -221,7 +691,7 @@
    "text": "🔴این که تو بازار دلار کاغذی چنده اصلا اهمیتی نداره\nمهم اونه که دلار در کالا چه رقمی باشه\nیک نمونه قیمت mdfدر چین 12دلاره یعنی با دلار 300تومنی میشه3600\nاما تو ایران کمترین قیمت 10 تومنه یعنی داره با دلار 900 تومنی محاسبه میشه!!\nفقط mdf نیستها،همه ی کالاها الان همینه!\nدلار 300؟ هه!\n\n‌",
    "has_video": false,
    "date": "2026-12-31T14:15:29+00:00",
-   "views": "1.86K",
+   "views": "2.08K",
    "url": "https://t.me/dakke_khabari7/138069",
    "images": []
   },
@@ -230,7 +700,7 @@
    "text": "🔴فقط یکسال -نه پنجاه سال- از انقلاب‌شون گذشته و اینم سالن جدیدِ فرودگاه دمشق؛\n\n‌",
    "has_video": true,
    "date": "2026-12-31T14:15:29+00:00",
-   "views": "2.04K",
+   "views": "2.27K",
    "url": "https://t.me/dakke_khabari7/138068",
    "images": []
   },
@@ -239,7 +709,7 @@
    "text": "🔴دکتر مطهرنیا: تا سه ماه اینده هرچه روبه جلو میریم احتمال جنگ نظامی بیشتر میشه و احتمال تغییر حکومت یا عوض شدن هویت کامل جمهوری اسلامی بیشتر میشه.\n\n‌",
    "has_video": false,
    "date": "2026-12-31T14:15:29+00:00",
-   "views": "1.94K",
+   "views": "2.17K",
    "url": "https://t.me/dakke_khabari7/138067",
    "images": []
   },
@@ -248,20 +718,20 @@
    "text": "🔴از امروز شروع کردن به:\n\nمستقر کردن نیروهای سرکوبگر و بستن راه‌های منتهی به مکان‌هایی که جاویدنامان دفن شدن تا جمعیت شکل نگیره!\n‌",
    "has_video": false,
    "date": "2026-12-31T14:15:29+00:00",
-   "views": "1.97K",
+   "views": "2.24K",
    "url": "https://t.me/dakke_khabari7/138064",
    "images": [
     {
      "src": "media/tg/138064_0.jpg",
-     "remote": "https://cdn1.telesco.pe/file/OzZRpUV_2QdgrSvYkhLUKNfrpjCaxIJrOY2jbDenSbGAb_Pyhvn2o43Bpn2YXOOP_tJ65hIDq9kIEgOd5IzkgzP4wOFKeV3RBWmJ0fQc_lZ32W41eAG6UykNz43H3RhOqQ59qq86jNZjLMwwLmke5ZMwM2llFFmLSOi4CkDbsRp0MflDZ9eF8SfneSjGaN_yR9t8y2U2i6y4A2banityE4zjIRFoXpA9NiA7T8Z9yqUi1tLiwi1Hw9qHudTuydm_L2YPnKexDRTupTLXMv1GjPOctKJ3_mvDTWg5CDIMMnSzUVKH3Cyz9pq0IQ6XSzHkb7FSASqeGahtKaml_ZCmJA.jpg"
+     "remote": "https://cdn1.telesco.pe/file/k9ZNfuz0ZfHJ5zaxOoMYXhYGt0-u6CDFwTMPm9Pdlg6idm2nWpmzaW1h2Ig8CNMsGR55XlY74C39I59knJK-mxmDVnQgnbWtQvhO7dgbm9sN-0mDTy0gZO9Yyt9ABotL3bKzRInHJwzL4kg1O9QviEP_YKDrKS1BiDzSAkTyE9-skZ0tMdOsI2FTDFU8xtVG8YapQJXpQn20aWEmgHLKHFE2eJHe0JtAvtGY7jS94OA5ae-3BYUUNqco8Lesn5WaHgY4bxnPDuznS_cfy_OUbWJcBxdYHw88Y4vopZvNTUtzAD_juQgNXrLPWHkzGpgwENYnJ1UbbeuqQ2PBtngBew.jpg"
     },
     {
      "src": "media/tg/138064_1.jpg",
-     "remote": "https://cdn1.telesco.pe/file/WndZguX46mHKkl87ncEIRjz-IEjRL06gZQdRfJ-4fzwY0rnKbUlmqHjDO3pljhzI760r9pOc7PBeBlBOmxwROn2qdQtni4u2g2wlAHmuYJKk5Xl4C0T7bWDQQYQrzni8Zn2DYVVicnLygtgqDsejrs7jI_EEoJJAgxuqNMufVk0Yjbdnc6hl2VSzmbDu2NG1zadsORSV1KkUyqFOCwXsOl0CQL4jzUBXaXcYJzxQpLOo1HXmzJO-RK-L-iqge1Wwx9lNQSI2bgH7UNgFiUZXOAM37RkShaGV7pzwQMWAL9P12XnKW5m94AP6afB6RdlArrllvQkDtTbPehgEtKTrjQ.jpg"
+     "remote": "https://cdn1.telesco.pe/file/g0sKMl4OHiqrcvjYftR7vJJIvUTBee-fGmTrGRvJ-VxtnvBHwxVRTfvVBLbuBK9Yf8QNQLUJopboU1KKbR8ZFOfdww_TVwm_orYoU6O91jLR7iz_ghgEWMM9uJW7YpHvSUWsKqSKVXWEBVqyqmjACVMhzvsioX_115IkKCzwvUJYno1V9oT02rFnm0CkGPXf9cDLUwzAJH5w6my_AmqwJq-JIoVCj_NTGKKK7KlyLdJLseNQw291WCN8M7UUgqIw5VHscQFUcRwGcms3RrtFjCH-lYQNx2LaexjGS8rFelcZop0BypMMe2ZHGTVb-lwzXIi2ZfGh42RR5NAbhmHHXA.jpg"
     },
     {
      "src": "media/tg/138064_2.jpg",
-     "remote": "https://cdn1.telesco.pe/file/ALS4TJDL7sMovPoP9zxw-XZDSWuhtctfM9JfypYcEh5LFKR6h8aENMDVEittEyGRrSuDGxvu3K6EpigWimmKPnKKoVaq2kY1aV3HbmpVzkpUrVm1YvAzBR-JWVNgvFJ0nSbXP4liuIaklcZX1RSP47HfiXLKxRWGBTrBvYncxPQfS_dCKZ0NQWfm2lXjp42bFCsw5rLElHtF17haQNW4R9L16yNSyS9rIP9yoB28pRm4veNHCshT3rSV2WhncyNtj4AJCSuSnCQZTzFlNnpv3_9x-B2lumWQz0YxOM1V8rXOkpgyaYOY1spMHIy3VC-B67H-pf670PnNuFTRlkpuDQ.jpg"
+     "remote": "https://cdn1.telesco.pe/file/vmiQ0ZHtm-vMj4yCsYgYSpUICwdNNnYUlnnQjtLdFNyT8mxBsvbiHicTElPT1vfRv6N7SKZAHTYfx-8dkCfdO_m6qZffwEaoI2eFcNghJUSJrlBOEgSKoDE0Sh1wCN-7EA0Qy073QFKdB3R0k2g34Io9o0tRWf1uGMcW-J4Rj5K1hYsOKTFwsKfMjjorQmGT0-m41CnTo4sElICSYdbebBLxlbULWHoRf-nV9VJPXjo3Vtieq5CRo8dbIrtisAw9L4xFMT3NLg9UTHkPJcl6SJ1ueoJWGxs2NO8mBJyeGyHm90888eYRLos-RNsZrKjGF9vLHryY8370baw10omycw.jpg"
     }
    ]
   },
@@ -270,7 +740,7 @@
    "text": "🔴 پزشکیان ول کن نیست \n\nمسعود خطاب به استاندار گیلان:\nاینجا چرا انقدر گرمه، معلومه که دمای اینجا 22 درجه‌ست‌. ولی دمای دفتر من 8 درجه‌ست!\n\n‌",
    "has_video": true,
    "date": "2026-12-31T11:38:24+00:00",
-   "views": "2.31K",
+   "views": "2.49K",
    "url": "https://t.me/dakke_khabari7/138063",
    "images": []
   },
@@ -279,12 +749,12 @@
    "text": "🔴 نیویورک تایمز:\nایران داره به شدت بررسی‌‌ میکنه که ببینه «علی شمخانی» جاسوس آمریکا و اسرائیل بوده یا نه. چون اون بوده که اصرار داشته ۹ اسفند جلسه در بیت رهبری برگزار بشه و همه رو به کشتن داد.\n‌",
    "has_video": false,
    "date": "2026-12-31T11:38:24+00:00",
-   "views": "2.17K",
+   "views": "2.35K",
    "url": "https://t.me/dakke_khabari7/138062",
    "images": [
     {
      "src": "media/tg/138062_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/sSsnuVI2CO7ZfdO7BECZKI4wav_c8BUQRnaT_hfw8VxqwNhtLpuiWvgSOBOHiqiVp9UGXpejF6cyaYt5UgUIwEWCiI_ZR5u5nMzv39OuqKYE0aXi5_PWtN-dn7y7l-al8wjwYenVSy2F1GNjLFivUwBC4fZHklgasE1QxPuHqZsobMYztpuph4wpDe09JnbNfrtnP0RvRk3bjNgH3YV84tL6a_eSKfLkN6Xt6giOPvc7YPQA7LY_WdOkv4UOXanVL6hlu0aGoqmeTzWgTs3of9FdO1kkLQ5_GgKccy4A_qHCBSIbFHU_Oq2wyOQYFImMl9PQ1O1NyQpXBF0-_yvdSg.jpg"
+     "remote": "https://cdn4.telesco.pe/file/P9AJGlwWnVsBztBu9DW4R-pOfV1Umq3e7FyrHEjRpK9g-tkqS1Eo69djiZGW4fP-u0MeUmrLp214u75A2UBSSbNS1xV8MX5tIvANlYB1VtFhJCKDbbREgISOz-A7wLV6Q_B-ppb4-Gqzdw4WOIJUAKDUKrhwWAN4mAPX1WIlr7oZr0O3tSQ-quS2WWVRu9eHwXhwa0LKpG-lRNkjh9DN2_L06NIz0ZlVRx2AMCIOD_Z4tvAcHKW62Ty91yBkIbqW79n5e6oIg-9v0UQ9VpGY1uceIf--7XBhKY0We6USYFvxEZV9Df1D-Ncowe_y7CyujgJvXUFHz2V0buGOtYfHIQ.jpg"
     }
    ]
   },
@@ -293,12 +763,12 @@
    "text": "🔴اکانت اتاق جنگ اسرائیل:\n\nطبق گزارش‌ها، ممکنه اسرائیل🇮🇱 طی 24 تا 72 ساعت آینده حملاتش به ایران🇮🇷 رو از سر بگیره!\n‌",
    "has_video": false,
    "date": "2026-12-31T11:38:24+00:00",
-   "views": "2.04K",
+   "views": "2.18K",
    "url": "https://t.me/dakke_khabari7/138061",
    "images": [
     {
      "src": "media/tg/138061_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/rew4WSUl-nPFPqhHuUw1OtehULFN1CcyFpmtD7az2OckGDAIvQk7Rj9EtaEq0FAGsbiRb_-TebK7Lyo_L9GpquOuH9jgUkb7ifSi1hq36PO4ChT-M42JNeXtdxpBoeA06T-XxUA7mAUPJ5Yt1ZRVpKH4MlNd4D3kIeMUW4IXwZml_K29ptHyGaI2LPiRsbhU1SUmtuOmQfGoKXMEXlKL00gcMcJOWWVpfh_RyzUJJlvdAxYjzD4r_lnZ-xcfI_Xaptg5f9B4O3YZweqXvotbtBkm4JuZ14OMElSA0IuDXksxJ0tOP6pD0CZfow2h67sS9YENdGLZ3rRQjGlY0NF3Dg.jpg"
+     "remote": "https://cdn4.telesco.pe/file/I3IHDKaAZzqrhcNkrpgaVw3yp4uNZVwZ8_g5OHw81N08_LjP4dLA_0of8MH-7ZcWole34moq0twOv68SssInAiDlGLdmMvKRIxS-Pqlr5cbycbxq1p67ztjjeSfgImPeG1Y0a457jVJsJfQ0q9wwDr6aakR14fJzDBz8KaJlDwrTumbLW9v95CPxrEW5zdzaVTqdo2IWnAKQsGUHnV-8tUUahvppMdohtgEqQwL4sbnvze_rHIi4UQrqDvRtQjrtMhl0P09KkV4X9PmAalbZyrJHPb5JbrmG-x5_mzOPo3fhSwdahbQOIwR0nxN5juQEMRB3piLP2y8rWbdQ7rflyg.jpg"
     }
    ]
   },
@@ -307,12 +777,12 @@
    "text": "🔴🇺🇸وزارت خارجه آمریکا:\n\nاگه لازم باشه، بازم همین کارو می‌کنیم.\n\nکمتر از یه سال بعد از اون سرکوب خونین اعتراضات دی‌ماه ۱۴۰۴ (ژانویه 2026)، عباس عراقچی تو پنجم دسامبر تو مجمع دوحه اومد رک و پوست‌کنده از سرکوب خشن رژیم دفاع کرد و گفت آماده‌ن دوباره همون کارو تکرار کنن.\nبا اینکه خودش قبول کرد اعتراضات اولش به‌خاطر مشکلات اقتصادی و مسالمت‌آمیز شروع شده بود، باز هم سعی کرد بندازه گردن «عناصر تروریستی» و این‌جوری توجیهش کنه.\nاین سرکوبی که عراقچی این‌قدر با علاقه ازش دفاع می‌کنه، حداقل 3117 نفر کشته داده؛ سازمانی‌های حقوق بشری هم میگن این عدد خیلی کمتر از واقعیته.\nهزاران خانواده هنوز داغدارن، ولی این آقا نه عذرخواهی می‌کنه نه مسئولیت قبول میکنه، فقط وعده میده که اگه مردم دوباره جرئت کنن حرف بزنن، بازم سرکوب میکنن.\nیه ضرب‌المثل فارسی هم هست که میگه:  \n«ظلم از حد که بگذره، ظالم می‌افته رو خاک.»\n\n‌",
    "has_video": false,
    "date": "2026-12-31T11:38:24+00:00",
-   "views": "1.96K",
+   "views": "2.13K",
    "url": "https://t.me/dakke_khabari7/138060",
    "images": [
     {
      "src": "media/tg/138060_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/Rc9os5MD1calKE-VBg1iMA13pVL5IKQcwKekubQvbd7fkkWrYZLXzz2uyKaG4H53LiNwnoVbbVgUbxlBhDHaZU1xHhLf5mwf0WMj8Giiwe-JXGLuN7g2H-5-2KYPaLjVjzak5b0C_2ORoBXj04e_ebiGXce1GwKwxYcjYntplK9jGXwN9MkaS_WA8y0Ney0qRstT-J2ZH4WmJ7w8WLYTXAPNirQ-b0mH8xHFqyo1HlwOcFRsIWbYs3RvziZ_msyVB9obBw0-8IE2WWF0_UG5P7IRfWUFG9SbL2wsILsD21SBtJSUSh0QdUr97WA7lBkZz3l7AIJHp0vlW-rDUvGZng.jpg"
+     "remote": "https://cdn4.telesco.pe/file/aLXwGkKD8PVlI3WKk2TjrF_nmq5z7S8P2NeY8Z6uzyJ3d0eHjcSQJ783YRbdzRRgACZopaD-OoK1hfA6oSShvWK7Dvcu84LGR8FE0W-WqszBl5IVOzdx1x5R0KyVUt7ctWOSlXXvaa--IGYznySdd58olgisHyJ21fGFdt9cSPWCmUJs1pzrn7AtXMRTtoYQa80v2SzYdqwY0qHLfqYkRF06SB8iE9j8tblM5fJgUT79r-xK6jeHXV9Nlu7rpgPQcPBmu0XPJ3jJ1xZntP3y4OsAqfhWN79n1hDmZ8Y4m0ucP-SC2fSPzF_PVk6Q2G_EKYZefGaWVwRlWnzTNoBuzg.jpg"
     }
    ]
   },
@@ -321,12 +791,12 @@
    "text": "🔴آقای پهلوی با توجه به اینکه بعضی مواقع پدرتان از شما سوال می‌کردند که فلان چیز «کو بابا»\n\nآیا شما دست‌کم بخشی از مسئولیت حمله آمریکا به «کوبا» را بر عهده می‌گیرید؟؟؟\n‌",
    "has_video": false,
    "date": "2026-12-31T11:38:24+00:00",
-   "views": "1.9K",
+   "views": "2.04K",
    "url": "https://t.me/dakke_khabari7/138059",
    "images": [
     {
      "src": "media/tg/138059_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/S8kLpqrjMeKmZdiXhQBJbjMBuoq2x6W_-8_FtVzSO7kDi1VBrUei5NF_u3Y3zvz7dpofTTFMjWz8I0YrAL8Uarq46t58J4wt5bPXC2E3JJsQIVoKsWnyCEGKPveYExDD0V3K8WKroOef74ZeSS7m_D-_vhleVvvjiesFKA4-SeWLacWSHT_2TolBhOY0LQPrAd36ecHVqcoH3XXXtgjXaAC3styreb6RVafnOo40cvoc0UGEdtXync5IQ9h3WpWf76Oy0DP7olJQco-LXaenvFCaL2ziegx99Eipshg7CICYc1z8zQF0Im8iAnknfh2KcfPQfP-9gsaaaPlrXP0rrg.jpg"
+     "remote": "https://cdn4.telesco.pe/file/HMYQdK3jNPyvHiy-QYFACHK-JYMEjUwG4-ktAbygRLzCSm8qWwxD6DvkPTCVnfadzTc7AUQZReC1wLDVBp4touK0J3VRav0AmKxxyOPsnZl7auIovPzhEvLSoCw5gkFOLXMUmoUOiy4hI2CTwIDL92UmqkAOP_lPe4AVmTNImuTOTRKeScCOU5CzcXIytx-VzThgPmiMvYsU1lVj21WA8NOzJ_g6-E8jgQ4it55AIx2pwEnWwo303whsRt4aLnq7zAjqKrBuUAeGrmbHTqdsqSz2FdeLyTRVXGPrGEHATXk6azngzbPxvtCu723xsSSLLt-emBjKT3X946BW6foTRg.jpg"
     }
    ]
   },
@@ -335,12 +805,12 @@
    "text": "🔴مردای ایرانی تو رتبه سوم خوش‌چهره‌ترین مردای جهان، بعد برزیل و ایتالیا قرار گرفتن.\n‌",
    "has_video": false,
    "date": "2026-12-31T11:38:24+00:00",
-   "views": "1.95K",
+   "views": "2.13K",
    "url": "https://t.me/dakke_khabari7/138058",
    "images": [
     {
      "src": "media/tg/138058_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/kE7zgr5LpHGVkk321-YddAXaV9ToyVunOOh_P3gRj7_Tdl6F0tV75Zl5hbaWUdWnQD0JUBWRU4ogWohIqiIYDgHr1v8qIXPZBedtYpJU4JWEa3Yk5OhvdRZnP21mAAfM1gGhLs6EqG0-6G0uRkAdU29WqNAeUluzTyrptcU9n3TTvRBXY_d3cNrwmYwcikQB-vZxs1C2h8iPh_ZADkdCg39noOIg_e9-UDEzPy99tG8YgNuImvm4-BKDS9HVvWN5fze-FOV5HavGQSvGowlSWVUSPeY17P29s2Xn3UNWWcf4bn70VD6zZ0-thtQ-3YWWF9z3yE7ONIL9izRNPzcRTw.jpg"
+     "remote": "https://cdn4.telesco.pe/file/pbGq4PCBUJaKnTE7cCZ2xyaEOSrlIn2_wpIgXt8Plrtq744j3zcWN6-C0rjBItYshmQTGX9PFP7c1RrccnlhXQZRejsXES1tHYI7hE9C1Occm0xnpGEly88dh5Cmu2sokYJJtXO4k71G67TFFJ6ddEuv-b3UjIHJcwgvde1Iblkw6GkIPOW25r3mOFXWu_0fq_ek9gOOH2vWOina3pG3tDoSl8-WMeCJqCCI3FO3aD5MI70e-TiDjYWY3BkBH6PBRPGNfwgt6oYVq-fJ2lhtT7Ap2M3zDeti8fim0EB_zDi0jkdkUPUmADvbmnaOK6DmtvNCBZgRlX6WoKu-FUDbGg.jpg"
     }
    ]
   },
@@ -349,7 +819,7 @@
    "text": "🔴قیمت‌ها در بازار سبزیجات هم عجیب شدن.\n\nریحون کیلویی ۳۰۰ هزار تومان!\n\n‌",
    "has_video": true,
    "date": "2026-12-31T10:04:39+00:00",
-   "views": "2.16K",
+   "views": "2.27K",
    "url": "https://t.me/dakke_khabari7/138057",
    "images": []
   },
@@ -358,12 +828,12 @@
    "text": "🔴کوبا روزی تقریبا ۲۰ ساعت برق نداره \nمتوسط درآمد ماهی ۲۰ دلار آمریکاس\nکمبود شدید غذا و بهداشت داره\nهیچوقت انتخابات نداشته\nکشوری که روز به لطف آمریکا پیشرفته و آباد بود با رهبری این دو کمونیست به چنین وضیعتی افتاده \n\n‌",
    "has_video": false,
    "date": "2026-12-31T10:04:39+00:00",
-   "views": "1.98K",
+   "views": "2.08K",
    "url": "https://t.me/dakke_khabari7/138056",
    "images": [
     {
      "src": "media/tg/138056_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/lxH-e2t3NB_QIo4GHjuOrvga0UjSiBCe35kJSmQl4kGKgtSJ8ouO6Iz9EoVk3PwzXQeqD4lNSis7PBKrg7iXLkIaeYnOoKzUI7qAE4K5fOnhMPAwQc-8okTUverRwwvAR_NvE07rctyL6Twf1qQm1NFLQlaoD_ZlfVLxzzM0KXm9uZvF9EhHZWS8WkZ1uEgSZUZp7IVSJFVwqTq107Vq-tRKsL61Qg3D3vzevDAfDD6YXPLTf4Q8zw02Xs4-5iLuKc3r2eONa5vm5SylsGIDRYqZgQ6JdlVSd6RtlGnnB3q28lBmDBN7JUSwUPSTRPZoeDKkHnIX4Fjbc-bV-rE7Jw.jpg"
+     "remote": "https://cdn4.telesco.pe/file/YguTESByFP5YXUGym3EY0DTbkW04GqM5qyl7DU1TGJhVz-HxD8TtD7y6GhYQ0oo2RqSU3L3st-GuZpUkophATJK78g-HepBnZQxd9xfce8bh6huVlIr2zZRF9vK8fDJ_Fh8E5_nV9X9zHR6c8a7UHEAnA2YF5oAYUYLe5OYtqcN7F--GR11oZohdW3UgHeYnXz76JkuD28ZDKkCnfJ82U3R_iRtkGsKGPk-W8mFPcArPoIFj5Qetno0siXMJnTlogt3ahzX6p9cASQ1HbopYeQ0k67nBUOh3igrPafdQxqgzKWSGDFCOgoOgf_bSo04KDnPQ_sChxHFlqcrJe-3usg.jpg"
     }
    ]
   },
@@ -372,12 +842,12 @@
    "text": "🔴فکر کردید الان وضعیت ایران از کوبا خیلی بهتره؟؟؟\n\nبه تاکسی ها در ایران\nبه وانت ها در ایران\nبه کامیون ها در ایران\nنگاه کنید ...\nبه انبوه موتورهای داغونی که هر طوری دلشون میخواد حرکت میکنن هم نگاه کنید ...\n\nاقتصاد دستوری\nاقتصاد کمونیستی\nاقتصاد رانتی\nیارانه های بی هدف\nتحریم و ....\nایران رو فرسوده کرده\n\n‌",
    "has_video": false,
    "date": "2026-12-31T10:04:39+00:00",
-   "views": "2.1K",
+   "views": "2.24K",
    "url": "https://t.me/dakke_khabari7/138055",
    "images": [
     {
      "src": "media/tg/138055_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/wBcUbcm1ZaJOSSk7ZO8vjheW_iV5vnScttDcqiqnljLKsDqP5OPjU3isRc4TnARvbri5qec2gRnnS4Ebd8qNk-uKHgWgoVOKq7NiQytqGonTZx4uOmmwWgBfSkx7A2xmZ5vFxy0Bd7zKYD_C5Jn6gOk7waMzQ6QPB1EggSPK_xngobar68WvyYv8xsPdqePM3N67v-1AUGgVr__5ESUxLsYONytOnkhWINFOYb4tvHTUf_niVJwCRar1ibDuUV-gdxi6bV4njGYKGbnpx7EVw8o-eoLn_i5iApEe-jDcllBL65_YWY4c_2peAwSWPNPflmTDKMVIk8dGVNRXhmaJfg.jpg"
+     "remote": "https://cdn4.telesco.pe/file/d9acbUkATxanvE9L1RC2b-ok_4JCR_66Q3DcW6GYl_a24XMSne3HebiSYal2vOjFlU0Q5ET8Zmi8hErC0H2yL02gVrliXrOGhmhGtXWqAoOyUXOLCrVm0mKJlJW0czbMfeQylUTo1iR_LNSRy1GRlwE8InVtcWunoj_XxGnMi8T_tAN2Jr4EDCO_OU5XJF_8ymyExMyw8tRC_Yo22JS6iMgop33OrXBrXbOIdfXFXLgv0Qwg9L0QzkYkx_XQmlfrlZ-lK3wArlBbkmQImUett065vars_Jf3rKpcNBQValVeuL0Bk968bb3sNFgRgLzPrIpkIjcwkVTiehE8dNg-6g.jpg"
     }
    ]
   },
@@ -386,12 +856,12 @@
    "text": "🔴تصویری که رسانه های داخلی به عنوان جدیدترین عکس مجتبی خامنه‌ای منتشر کرده بودن، با هوش مصنوعی ساخته شده بود \n\nعرزشی؟\nخوبی؟\n\n‌",
    "has_video": false,
    "date": "2026-12-31T10:04:39+00:00",
-   "views": "2.04K",
+   "views": "2.14K",
    "url": "https://t.me/dakke_khabari7/138054",
    "images": [
     {
      "src": "media/tg/138054_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/t6n5Y0ENT2tC3zVyMQyUTZhFLoly6DLxsJQaR9OwSUe6odY2GZ_Q-Rm249A5tlCs8taHRBFGP6uzyYwAiqml30fI9LioHU01wd_jiHmeNGGb_knchXeyJmxbyfbx437N1kIhe6q3rz_LCOwW69Wxrvkzn1UYws0KEv5Y0NyxVxZpjXGeU7KjhnAMqVxDdvEqd8xOad4giAfR5QA9HXUPf6lYu7X8qouL5pQdlTxJtH3JV7hpyczaQzpMFhsOlx9qFkB93LS5zrvg_jjyQXlE55eFHZtfDiTS54LIx7E7mQBfpInwb8rwHJKbnRKAuAfB9Ue1DABHPx4_a1zZqmVBDA.jpg"
+     "remote": "https://cdn4.telesco.pe/file/B3DgEB62Neh4gQPkS4GoP6cg8-CTUYJ28dsAP8c_ly1T0YvbkPaNYCvl5GdRgIkkplPAFWXJP10CsOTfkG1KpwgxAHXK9Nb65HU7p6YWoAzq4x81PNGcMEx9LMEo-_STQWJaJqd9zqswB0VQVM2kpav13JKmi5wpP5yWhgHAZ6bmKwlftAKm-v8tUUJPx1YLu3VDlM8jG-ggf4oDh_FuSYDmMebPnP6nygi9BLnUBUqKGcwFysPs9RYIzl-IvGlILfb-wTa_anmABxsEFaO9PaylSvjzgyrDz2C5RN2LWQYCScZrwLAycA06GIA1KSwQt5fH22PDgQT1IsjNgl2pMA.jpg"
     }
    ]
   },
@@ -400,7 +870,7 @@
    "text": "🔴‌ ‌‏فیلم تازه منتشر شده از عملیات زمینی ارتش آمریکا در اطراف اصفهان\n\nیارو تو روز روشن با چند هواپیما و پهپاد اومده تو جاده اسفالت تو قلب کشور نیرو پیاده کرده و عملیات انجام داده و تیک اف زده رفته\n گنده گوزها فقط مقابل مردم بی دفاع عرض اندام دارند!\n\n‌",
    "has_video": true,
    "date": "2026-12-31T06:20:57+00:00",
-   "views": "2.18K",
+   "views": "2.26K",
    "url": "https://t.me/dakke_khabari7/138053",
    "images": []
   },
@@ -409,7 +879,7 @@
    "text": "فارس بت💎\nسایتی منحصربفرد و پر آپشن💎\n@FarsBetIr\n@FarsBetIr",
    "has_video": false,
    "date": "2026-12-31T06:20:43+00:00",
-   "views": "1.92K",
+   "views": "2K",
    "url": "https://t.me/dakke_khabari7/138052",
    "images": []
   },
@@ -418,12 +888,12 @@
    "text": "🎁 بدون واریز 🟥🟥 میلیون تومان از فارس‌بت جایزه بگیر! 🔥🤩\n\n📋 شرایط استفاده از شرط رایگان :\n\n1️⃣ حداقل تعداد انتخاب‌ها در هر شرط میکس: ۱۰ انتخاب\n2️⃣ حداقل ضریب هر انتخاب: ۱.۴\n3️⃣ حداکثر مبلغ دریافتی از شرط رایگان: ۵۰,۰۰۰,۰۰۰ تومان\n4️⃣ شرط رایگان فقط برای مسابقات فوتبال و رویدادهای مشخص‌شده قابل استفاده است.!\n\n🔴 فارس‌بت؛ هیجان در هر انتخاب!\n\n 🔹ورود به سایت: 👇\n✅ https://www.farsbet.com/fa/\n\n🌐 کانال رسمی ما: 👇🅰r10\n✅ https://t.me/FarsBetIr",
    "has_video": false,
    "date": "2026-12-31T06:20:43+00:00",
-   "views": "1.91K",
+   "views": "2K",
    "url": "https://t.me/dakke_khabari7/138051",
    "images": [
     {
      "src": "media/tg/138051_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/dD-g7t8IBU5FLqR91LzPxRO4pbfJI6mMtXnPJNrms0nGiVTtugZbUVWcCt6hqAV8ENO2Kcoc0m1_yDl0GkxqG8VS2JuhRpKI9uj3600_OMZo_Zdb1qzX1_2LMenr9iFZHprxi7XIm05dMmHX8xuSDEpd650gcQJ2IhNEF7h64yF5OAt_5P5-NLr8aT6hSt3LjxCyn5D5VRRraa5sGQQp-4G7T92Z4NAYZdEqMVXiC2KeLQGO75wgD4QPRobLQss2z97Xq39VAoC6uayIidsBpV17fp9owlKJQzv3U_atVCT-Iz64utxZrEF7jOfSgriYyk49nFRPFjiYP3Eem6W07g.jpg"
+     "remote": "https://cdn4.telesco.pe/file/W2Qn6LwVTpNikChLI9HHT09NQSEfTw09XcjgR_4nDxsg4q4T7suTLG0CD5XLugdrRT-em-TlX5tJ8vJXUr3iuHZUlhkQtvCl5tpHh9L_kCcCVbaL-ww0DeTvdlG-md93jN33aubSiy0fty3TiXVZPu64YIw5d4KyMCwFR-C4FUPkJ2e9G-lA3Bn3fli5_cIYj_xwJvihZ34YN1vIi5BMfesbmVBRjZ1gF5eR49Iw0mYpNyFk1HLpEbM533KRO9dtYZmNOrk0pwsXfrtg3wg9xmqNCNjgAOadE-x-w9ZctSHqUNzzGl2AZQwULy8g8I136c6dHcu--vezwn-bzjLBrw.jpg"
     }
    ]
   },
@@ -432,7 +902,7 @@
    "text": "🔴دومین مقاله‌ی یه خبرگزاری خارجی از اعتراضات دی‌ماه ایران (۱۸ و ۱۹دی) که به‌تازگی منتشر شده؛\n\n▫️ماجرا از کجا شروع شد؟ \nچند روز قبل از 18دی، بازار تهران به خاطر سقوط وحشتناک ریال و گرونی کمرشکن، مغازه‌ها رو تعطیل کردن.\nاعتراض اولش اقتصادی شروع شد، ولی سریع تبدیل شد به خیزش سراسری علیه کل رژیم.\nمردم تو خیابون‌ها شعار «مرگ بر دیکتاتور» و «مرگ بر جمهوری اسلامی» میدادن و بعضی‌ها از رضا پهلوی حمایت میکردن.\n▫️مقیاسش چقدر بود؟ \nبیش از 792 اعتراض خیابونی تو سراسر ایران ثبت شده. تو بیش از 400 شهر و شهرک درگیری بوده.\n▫️اوج فاجعه چی بود؟ \nشب‌های 8 و 9 ژانویه 2026 (۱۸ و ۱۹ دی ۱۴۰۴). نیروهای امنیتی (سپاه و بسیج) با تیراندازی مستقیم، تک‌تیرانداز و سلاح جنگی به جان مردم افتادن.\nاینترنت تقریباً کامل قطع شد تا دنیا نبینه چی داره میگذره.\n▫️آمار کشته‌ها: \nطبق گفته نویسنده، سازمان ملل تخمین میزنه که بیش از 30 هزار نفر بین 28 دسامبر 2025 تا 9 ژانویه 2026 (۷ تا ۱۹ دی ۱۴۰۴) قتل عام شدن.\nبعضی اسناد داخلی رژیم و منابع پزشکی حتی تا 36,500 نفر و بالاتر هم گفته‌ن (بیشترشون تو همون دو شب کشته شدن).\nآمار رسمی رژیم حدود 3 هزار نفره، ولی حقوق‌بشری‌ها و پزشکان داخل کشور میگن خیلی بیشتره.\nبیمارستان‌ها پر از جنازه شدن، کیسه‌های جسد تموم شد، بعضی مجروح‌ها رو تو بیمارستان‌ها کارشون رو تموم کردن (کشتن).\nجوون‌ها، زن‌ها، دانشجوها و کسبه تا آخرین نفس مقاومت کردن و رژیم با وحشیانه‌ترین سرکوبِ تاریخِ معاصرِ ایران، جوابشون رو داد.",
    "has_video": false,
    "date": "2026-12-31T06:20:13+00:00",
-   "views": "1.95K",
+   "views": "2K",
    "url": "https://t.me/dakke_khabari7/138050",
    "images": []
   },
@@ -441,7 +911,7 @@
    "text": "🔴ویدیوی جدید از ۱۸ دی در اصفهان \n\nافشای صحنه خای تکان‌دهنده از بیمارستان منتظری\n\n‌",
    "has_video": true,
    "date": "2026-12-31T06:20:13+00:00",
-   "views": "1.86K",
+   "views": "1.95K",
    "url": "https://t.me/dakke_khabari7/138049",
    "images": []
   },
@@ -450,7 +920,7 @@
    "text": "🔴برای اینکه بفهمید قدرت مطلق اگر دست خاندان رفسنجانی و فرقه‌های متعدد متصل به این خانواده بیافته چی میشه این ویدیو رو ببینید.\n‌",
    "has_video": true,
    "date": "2026-12-31T06:20:13+00:00",
-   "views": "2K",
+   "views": "2.08K",
    "url": "https://t.me/dakke_khabari7/138048",
    "images": []
   },
@@ -459,7 +929,7 @@
    "text": "🔴مارک لوین در واکنش به انتشار خبر جلسه محرمانه ترامپ درباره آغاز جنگ با ایران:\n\n بار دیگر اطلاعات بسیار محرمانه امنیت ملی افشا شده است. قویاً از دادستان کل آمریکا می‌خواهم فوراً دستور آغاز تحقیقات کیفری درباره افشای اطلاعات امنیت ملی در بالاترین سطح محرمانگی را صادر کند.\n\n‌",
    "has_video": false,
    "date": "2026-12-31T06:20:13+00:00",
-   "views": "2.11K",
+   "views": "2.19K",
    "url": "https://t.me/dakke_khabari7/138047",
    "images": []
   },
@@ -468,12 +938,12 @@
    "text": "🔴 ارتش آمریکا در حال لشکرکشی به سمت خاورمیانست و تعداد زیادی هواپیمای ترابری رو به خاورمیانه فرستاده، بنظر میرسه جنگ بسیار نزدیکه.\n\n‌",
    "has_video": false,
    "date": "2026-12-31T06:20:13+00:00",
-   "views": "2.03K",
+   "views": "2.12K",
    "url": "https://t.me/dakke_khabari7/138046",
    "images": [
     {
      "src": "media/tg/138046_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/LhvW0WyW69pZ8qRqKCTW-P-GN_RB8bdxHRFlNz-RPlBYcU0lPloP2Q_5nFXZ3OGDi1g93sqhdaP-WpmtRQDWO9UekDK3bK6__XhGwHNqp0SkXogJw4SwEcCxY8Axou3-XzbB7VRPMVZn70xv9NO6hoc_lVDo1GuBaQS0eLCt0pKkd3LRBtRwz8nrfLI-bNto87LD_0wY44_AKC9hsB_o9W-f3REZjdWBO0KgCUTuPBDddy0y8NczvjZ7AmVLTMbXMco3CQ-cerVHRf0lefPJAXcEVU9pdDbZzEFElhiJ3fg7qJA3Ka3KgfR2XN793TwTCWmwYOwaQd0Gn5bfgeZ5JA.jpg"
+     "remote": "https://cdn4.telesco.pe/file/ag7Un2x7X5QIrdaaz2QhYTGVgfAaitRvtXio7Ey-P8W1E53uP1WNENY9_TFqlNV2EpkNwoy2hsxZnC5mVD4e_vB67_NuiMzbzmnrjAnASIPEjNo1tF1GwAm9YZlSqkZ4-XFpzFnPfv6r_RC1uoWLnAELPzMmkIx05Mztd_oLfSfZmpupkjkgo3QD6fwXuIfo7KW8iQWA1vlFrMwOQTk-HH-y_pcWUajWALnqPB-azrmlrkePPCEywrchNxiPSaPhJYgm1z0UKTGcVytPvkP2CqIzmRz57Iet9JlEdXDI-2sPoezVGhdK1uPEuS4VuYQ44R9MOpk1CxZU5xdrpSn_8A.jpg"
     }
    ]
   },
@@ -482,12 +952,12 @@
    "text": "🔴واکنشِ مادرِ دانیال برکتی به صداوسیما:\n\nظاهراً صدا و سیما از عکس پسر من گوشه تصاویر به همراه عکس یه عده دیگه از جاویدناما استفاده کرده با عنوان کشته شده با سلاح سرد توسط دشمن صهیونی!!!\nتو همون پزشکی قانونی بی‌در و پیکر خودتون علت کشته شدن دانیال گلوله خورده!! جدا از ده‌ها شاهدی که هستند و دیدند که دانیال با گلوله‌ی شما به زمین افتاده!!\nدست از روایات‌های دروغین و بیشتر آزار دادن ما بردارید و یادتون باشه مگر اینکه من مرده باشم که شما بتونید واقعیت رو جور دیگه‌ای عنوان کنید!!\n‌",
    "has_video": false,
    "date": "2026-12-31T06:20:13+00:00",
-   "views": "1.88K",
+   "views": "1.97K",
    "url": "https://t.me/dakke_khabari7/138045",
    "images": [
     {
      "src": "media/tg/138045_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/a4S5i-S40FJysg4eW6gvv0AVcpL_2FoWT8Q2FtGcxJc6vgNsyF5Au3Fz9H9bry1JdiqF4b7KQbVo7Hmh6pHA0AqO9sOb0G0EJq66yZqsx71wUOgmAFyX6c9EPBSU8XH0uQISqMWMMmNt975EyWrCa9M5yYzVFsTrZt8K39mhxonOl3-3JSk93TQZ9OMIy1xY3jOO-PjIiwmsX4wjVQeIzUFKNjhxLGKNSwEngM5FaowL39FOWuFcG-yhWEgT2urTh1YBsopQ3ABlfTkDfMAcsaFBU06Rv4OOwpPMMU7cIg7-N-4qMuSxFSpAoqag4YAjCtjLx-Hgikr4jaX2BFSnHw.jpg"
+     "remote": "https://cdn4.telesco.pe/file/XYA3SN2rPs9qWHn7KHa3-uRIRZjrJWPsOrz-WAM7JYhhzurNPfGDy9-HUl8obYWVPIpkBE9nyNMDXQ6iFQThnDkbITgWR85xSYO_cl_Ahe_eZr4YA2bhoD30E4p1unICpjQD1ewIRGIroosHz8YITCpRFwMqFNaZBZfE1-5KMACfotHc-7_eGCB0XgyIiMGbSWQtnMiEJ783D1Kxrb1SNWycM3Vf1QQMv91XjpOPYfLC4zyFnTT8Or4K_7VenQPY0iDq-hFbxIgzARwZEX6Qsskt-OFI0RifGyXDzReTl_AZwyU60zOfpmcbXLc8YH2qYT9h2Z-GAQkE6miitVwUpw.jpg"
     }
    ]
   },
@@ -496,12 +966,12 @@
    "text": "🔴فوری، تاکر کارلسون مجری مشهور آمریکایی:\nآمریکا قصد داره دوباره به ایران حمله کنه! این تصمیم فردا توی واشنگتن گرفته خواهد شد‌. ترامپ دنبال از سر گیریه جنگه و ممکنه طی چند روز آینده، جنگ شروع بشه.\nبرنامه فعلی آمریکا، یه جنگ کوتاه اما بمبارون شدید و ترور نظامی و رهبران ایرانه.\n‌",
    "has_video": false,
    "date": "2026-12-31T06:20:13+00:00",
-   "views": "1.9K",
+   "views": "1.98K",
    "url": "https://t.me/dakke_khabari7/138044",
    "images": [
     {
      "src": "media/tg/138044_0.jpg",
-     "remote": "https://cdn1.telesco.pe/file/YytXVov5ec0B57XQYl8sMmgwWkC155Zf5q-Cv8OwdJN9x821SDfAiMffoXfFbiwKCUfUs8tX3MGRV0FyyNX45SIkQ0G6-leVv-UwzvQTqhKDhqbS6ab_Or3wk3BVKgGUvhDIU6VDhJWXp88y5FFgYIHcT7a1fXdTuz9gAyg2I2LycMk03EsmhBt5xF_SKZkf1gkbeSY7XdO_ZDkHgS-KCu_kI96yAWmRe6qVdHbTxEn2jQnGwWIkzf5RETlkyTv0hwgEwbhdUuzfNoAN4q6pVbE11a_eTotgBq7LkWm8zpgWHZtXtn56jkYmAmANfo3BNj1E9557nxWYpMSV7NcKeA.jpg"
+     "remote": "https://cdn1.telesco.pe/file/dMC7-KKJKcGVfhMxA9rDsv_Z4bNM65QyTmsBhQrQp9E5b93z-NO0t3Yu8h2fP0FpEHAzRTMD387IzModov7wud66qcMIhovTmsul78O9sDKCczSxH3UP-Sl_63fqoY4hPj5osBjTAn5BI6EZeLXiPiJdSScAbi754QpPVMSS8iO9eX3xKr2H-cZNWGF_32A3yCmCKurK-DyMNu3Ef6uqIalMT-XMuo_UG1gx81hClJn02P5S747lPcNKLqqet03Kb0UlHzdcY3Z3iSZBsoqmZqPH7nV2rya-Iswef9xvf81CQCmwgMJLtVDm_UUxBj_hs_qn8A6fcHLG-YeEn6osbQ.jpg"
     }
    ]
   },
@@ -510,12 +980,12 @@
    "text": "🔴پر میزنه دلمون واسه جنگنده ها🔥\n\n‌",
    "has_video": false,
    "date": "2026-12-31T06:20:13+00:00",
-   "views": "1.96K",
+   "views": "2.06K",
    "url": "https://t.me/dakke_khabari7/138043",
    "images": [
     {
      "src": "media/tg/138043_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/Nj4oryNX4IarGLvt6rolaPxHy3IGjbqtMRGxEA9Rsc0F1CrBonM4TwdCdFMZSLn2jq7aTi81wE7yFuXQzxcS6LgS9HgqwCMHH-7OqpwMIdAeWMh2neKxZVsx459v-WR47boOimWZJYqePxI7wFNcLqAo1X7GZW0CuNqJJkJMpZSvbHhgyo6c9kKRAb9P2vN5-8fOcCd8fpJPuwEJtbozVJqiDXVqIFHyX4Z85y25BuSfl9SD7i0lKsOTcd-A_Lag2HBIHqf9aiSP4hpPN0FSX7Pkw9OmmNudh_f45ljwQ5In_tK3THOKe7pO3pJJL72zrYfTX_gzA3k8ga7_XNqWWw.jpg"
+     "remote": "https://cdn4.telesco.pe/file/N8H8_-sPPlHcepoyxb9W5tImk3ScRXcwAa1y2syEXlAoWQXHE3YnKMlXtJLHR-okquqOr_KgG_h-cN7ABnX4yx-BDBMCpIu_dGfckbMmF7hW6L0iYqpnfbDDtRdmRY1tD93sIOO83gcwavP5ypcOQOxauINDSEfRMF1wRebvFFENE27i6mbxCIzuE-KKWYUevHC5jkbP2q3Iv8BaliAZ0T6l7SH6Sx1odvu25dGDSXuOjwrfbV1erw0_LCbPybGSoQ8bcOocTVUZHPiW3-ajoWr6hROJuKmitGo84pIPAMA6Op3haQz0Mctm2q_sZZ8TiI0x8msFs1AO366_Gh3Hfg.jpg"
     }
    ]
   },
@@ -524,7 +994,7 @@
    "text": "🔴شاید جالب باشه بدونید که؛\nحداقل حقوق کارگر در کوبا ۳۲۰۰ پزو هست و قیمت یک شونه تخم مرغ در فروشگاه ها ۳۵۰۰ پزو هست. یعنی برای خرید یک شونه تخم مرغ باید یه چیزیم بزارن رو حقوقشون تا بتونن بخرنش. رسما دارن از گرسنگی میمیرن ولی بازم حکومتشون سرکاره.\nبا همین فرمون اگه بریم این وضعیت درآینده نه چندان دور؛ انتظار ما رو هم میکشه.\n ‌",
    "has_video": false,
    "date": "2026-12-31T06:20:13+00:00",
-   "views": "2.08K",
+   "views": "2.2K",
    "url": "https://t.me/dakke_khabari7/138042",
    "images": []
   },
@@ -533,7 +1003,7 @@
    "text": "تمامی اولویت‌ هایتان را فهرست کنید، سه تای اول را نگه دارید و بقیه را دور بریزید، بخش بزرگی از اتلاف انرژی ما ناشی از عدم تمرکز بر اولویت‌هاست!\n\nصبح بخیر💫",
    "has_video": false,
    "date": "2026-12-31T05:12:21+00:00",
-   "views": "2.14K",
+   "views": "2.26K",
    "url": "https://t.me/dakke_khabari7/138041",
    "images": []
   },
@@ -542,7 +1012,7 @@
    "text": "❤️با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید💻\n1️⃣2️⃣3️⃣4️⃣\n📱سایت رسمی وانیکس بت📱\n8️⃣کد هدیه بونوس 100% برای اولین واریز 💰💰💰👇\nIRANOFF\n1️⃣کانال فارسی 1Xbet👇\n📱 https://t.me/IRANOFF_1XBET",
    "has_video": false,
    "date": "2026-12-30T20:02:51+00:00",
-   "views": "259",
+   "views": "261",
    "url": "https://t.me/dakke_khabari7/138040",
    "images": []
   },
@@ -551,7 +1021,7 @@
    "text": "1️⃣ نسخه رسمی و بدون فیلترینگ 1XBET 1️⃣\n\n🎁 بونوس 200% برای اولین واریز (شارژ 3 برابری واریز اول📈)\n\n1️⃣ کد هدیه بونوس (لمس برای کپی): \nIRANOFF\n❤️سایت رسمی و بدون فیلتر❤️\n\n1️⃣ دانلود اپلیکیشن بدون فیلتر👇🅰9\n📱T.ME/IRANOFF_1XBET",
    "has_video": false,
    "date": "2026-12-30T20:02:51+00:00",
-   "views": "2.19K",
+   "views": "2.23K",
    "url": "https://t.me/dakke_khabari7/138039",
    "images": [
     {
@@ -565,7 +1035,7 @@
    "text": "🔴کشف جدید عبدالناصر همتی:\nکسانی که دلار می خرند با افزایش قیمت فکر میکنند سود می کنند. قیمت دلار متناسب با تورم بالا می رود بنابراین شما فقط ضرر نمی کنید سودی در کار نیست \n‌",
    "has_video": false,
    "date": "2026-12-30T20:02:09+00:00",
-   "views": "2.15K",
+   "views": "2.19K",
    "url": "https://t.me/dakke_khabari7/138038",
    "images": [
     {
@@ -579,12 +1049,12 @@
    "text": "🔴ادعای احمد ذوالقدر، مشاور فرمانده کل سپاه پاسداران :\nپیشرفت‌های جمهوری اسلامی هراس را در دل دشمنان انداخته است.\n‌",
    "has_video": false,
    "date": "2026-12-30T20:02:08+00:00",
-   "views": "2.09K",
+   "views": "2.16K",
    "url": "https://t.me/dakke_khabari7/138037",
    "images": [
     {
      "src": "media/tg/138037_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/Z4ddxgvl6_RCniHaGzzeEfN6zqKXBX517v6uqV_q2_dq0F5iBuM1pMhnwuoTdL2Gxc0lFFhYUsv79ZiFGBRWMCppFIa-Indp3Fr4L1DBgX8ECSNJ1JqmpgAznujEDy7_OwjeJ4cOfnctkgtbbkKGL_OCAQ-XRIVRVCefUPuTOVk4bQ23kfY_igDCurFu7Uu58FkIw_EOAJk1ISodQzCsfri0rSw7ihpYYeYW1fDOkMPGbIhanbPNyr3Cc0p-RnxJDjczVYG95MXd3CdkBKaUGhet81ryR8rAgSMr88Pc_rbAYwASWXtL6AfouBXLbSzKy1pRIQblhVgae9OJpC-DDg.jpg"
+     "remote": "https://cdn4.telesco.pe/file/CtAO_agIAgQx-UVmdl71_bX9DoNe5AWhoxF73nx2oGCrmSR-242MtgKCGLd-Q3s2lt_UrWfhdWTIUtZPcRWwtU5qIRyqOAUNuV1S30VJnHj2z5IORR13Zfa9Qb63Sb68RVmLR8MYWn7Yszk5DMAxwXJWb71ypeCsEDqcKo9iqMJxiUDvpvGcIPJqlbXA1OnIXXRCsbX1R4ClU_v21mB2BTqT-ssGB58zb88WIMd8uF9k9Ex93qHRnFvqgGAp8UrVRyAEHdDNC5G779D01p4yLuiqUHaEcLEE4Veo0UK9xDYnrFiTMg4njhpeHM2iuh81-nNuijHl77KODZyua-hw4w.jpg"
     }
    ]
   },
@@ -593,12 +1063,12 @@
    "text": "🔴در حرکتی انقلابی احسان بی‌آزار، آخوند حکومتی و متولی امامزاده صالح تجریش، به عنوان مدیرفنی تیم بوکس استقلال انتخاب شد!\n\n‌",
    "has_video": false,
    "date": "2026-12-30T20:02:08+00:00",
-   "views": "2.09K",
+   "views": "2.14K",
    "url": "https://t.me/dakke_khabari7/138036",
    "images": [
     {
      "src": "media/tg/138036_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/akqbjLINLr721KJf9_9jGQFCywXwienSRXtxByHsxEiRFF7B0hl9EfdYiRRO90H3cumq_uqjW1AnZFBS5IqsRMo5ZQvrty-obAVwKgk9u5giRprc9Ca7z6cx-0vkCQKMMEMzaRal_YpOqHioeB34g5SyDdd1_uOiC8vqBmExyl9k_x8LO12b2m05bnIK3HEfep-5c3fuqDYEJ-8NTXmI6dx-UlVsr8OYhTy9aU9B0mErg1Sj9ONvR-Or34D64D2Yw9ozacJTP4qKE4NJjYQZcP0x5VWtVIERC-oDcY3gPjKvJvDvjvErm_OHHg46bZFQ7PXk9LCnw31UkBnytrMW3w.jpg"
+     "remote": "https://cdn4.telesco.pe/file/rLW0OVz0eujMvIQRUfAUpduUBe0VDKfPjL5mJPvZFfCZ6QNbqesw8W46OzzYc5PDYWBClAYaxzBpFJS89_vQ4_EolnWBR3zo-oySipGaXT9RnhFEs0uwm2W_PzdueUpqh5Q5RhCXrX1fjzofsi-va_Gay-Ul_wRB6lEv76H_RecWOzThBD5DojHO5BbJaYi6gn3mK2co5lla3bOaXYOITO7vcdIOTQHoDHksJL2ExzVAha4KhS4xPhhZAgBxaW0B7Qv7d6A3srQVQUXiBZwWtja5aIlPxWf_eXwfIa21xIqxHtm5riV3B6-6j2f0G3mfhKyzeIx_jylxTAY4QTV3Og.jpg"
     }
    ]
   },
@@ -607,7 +1077,7 @@
    "text": "🔴درگیری لفظی سحر امامی مجری صداوسیما با سفیر ایران در کوبا\n\n🔻سفیر:\n «آقای ترامپ» باید بداند....\n\n🔻سحر امامی مجری:\n نگویید «آقای ترامپ»؛ بگویید «ترامپ قمار باز»\n\n🔻سفیر: \nما دیپلمات هستیم؛ ما برای وصل کردن آمدیم/ نی برای فصل کردن آمدیم.\n\n🔻مجری: \nحتی وزارت‌خارجه‌ای‌ها هم ترامپ را «آقا» خطاب نمی‌کنند.\n\n🔻سفیر:\n من خودم برادر شهید هستم خانم.\n\n‌",
    "has_video": true,
    "date": "2026-12-30T20:02:08+00:00",
-   "views": "2.19K",
+   "views": "2.24K",
    "url": "https://t.me/dakke_khabari7/138035",
    "images": []
   },
@@ -616,7 +1086,7 @@
    "text": "🔴متأسفانه برخی از تریبون‌های پادشاهی‌خواه با اینکه شاهزاده هیچ فراخوانی برای حضور در خیابان ندادن دارن مردم رو تحریک می‌کنن که در سالگرد جاویدنامان به خیابان‌ها بیان ...\nاین دقیقاً همون چیزی هست که ج.ا. می‌خواد یعنی دسته دسته عزیزان ما رو به قتل برسونه و دیگه نیرویی برای فراخوان نهایی باقی نمونه (زمانی که یا دستگاه سرکوب با کمک نیروی خارجی ضعیف بشه یا گروه‌هایی داخل کشور مسلح بشن یا هر دو مورد).\nخواهش می‌کنم کانال‌هایی که مردم رو تحریک به حضور بی‌دفاع در خیابان می‌کنن رو رسوا کنین، این برنامه از سمت سایبری‌های حکومتی است. جون عزیزانمون، خون عزیزانمون ارزش داره الان وقتش نیست، خود شاهزاده هم اینو می‌دونن\n\n‌",
    "has_video": false,
    "date": "2026-12-30T20:02:08+00:00",
-   "views": "2.3K",
+   "views": "2.35K",
    "url": "https://t.me/dakke_khabari7/138034",
    "images": []
   },
@@ -625,12 +1095,12 @@
    "text": "🔴بروجردی؛ نماینده مجلس:\nتجربه ده ها سال مقاومت جلوی آمریکا رو در اختیار کوبا قرار میدیم تا بتونن مثل ما جلوی آمریکا پیروز شن.\n\n‌",
    "has_video": false,
    "date": "2026-12-30T18:06:08+00:00",
-   "views": "2.49K",
+   "views": "2.53K",
    "url": "https://t.me/dakke_khabari7/138033",
    "images": [
     {
      "src": "media/tg/138033_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/G4VZn5oq55-FKk2w6Z7mVZ-uUhI5jF946jDTC0UaP9Lpfkhi6NZCmIL2uJd5or5I7aBQN3Ipeh4TjPDM31-9YEUblCuHvG0FNXrc3VrElW4Wu-L5pvrq5hX9BsOXqSR7VXaeG_-ISaHFdG6ilct99aKevP4c1_jFfFgE3fYiecUUGbgIXGW3rfwMOZTEeQeZyJOYcoH8V1cDQ4_RpkYtJ4QRMXlaAoYTGOehLwBhWOqckEBSfPomb1JIi7xNFV3HVptx3XvMiFUx_Og00tjoVz7zY-34yEkbu_-kD0qxXAdnHLw98cq6tmYoQspIdpvqRzM1IFVpe9LK5-wV0OXKLg.jpg"
+     "remote": "https://cdn4.telesco.pe/file/V9JTmZ726-KHmLjsYGwPdbNP5cxDYj1wp275lIedtRiiyyYwezWW_njeMljJCZeB1mkrdvggAd1XEAudN3bl0b-8q1fq8R-tJTSME5FZJYmnPVmiaA_1-bX8D--NyMRikvxNjzNvZYNRyx1Z1xhraUugNHoqsxgDAJM6Iboct_OUBt9GmE8oxCX4n24CWaQPAakMd2hFOff3RGMcB_TZmFJss8rZVVoYFxhDli_XuIqMoRL371yFd35vzCD4ed_LCVUNeZUqYqdp2dEiIlRF2sYaRVC5wlz_9Csled-iXuGbey7Hzp0RJMupAYKLwePMlaLEPGkADI8qWdhFRsrR7Q.jpg"
     }
    ]
   },
@@ -639,12 +1109,12 @@
    "text": "🔴مدیرای مدارس دارن برای ۱۸ و ۱۹ دی تو گروه‌های کلاسی پیام می‌دن که هر کی پروفایلش رو مشکی کنه، از امتحان محروم می‌شه!\n\nحواستون باشه یه وقت پروفایل سیاه نذارید چون قدرت اول منطقه و چهارم جهان و اول الهی می‌ترسه\n‌",
    "has_video": false,
    "date": "2026-12-30T16:38:08+00:00",
-   "views": "2.38K",
+   "views": "2.41K",
    "url": "https://t.me/dakke_khabari7/138032",
    "images": [
     {
      "src": "media/tg/138032_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/W4W692Ds5OexXfQnoFHn5LRfvR5ZMRQG0imt88fCoViZyQIpKbqkhb0SYAEGALqeT4Dxwhcr0aZ5yLaNxa-hbOu2-Ubv1u0HbC70eV5qHPii76IWz_Ag6y5LWflo3WdiSNN3MN9NiUWPF1-DB75JrdLzW2g5GGUXCgt0bDioubMPg6BFfevYKVCqf1h62mioEPEej5mJBjaESurDpJ0n8wa5Fw0NwCU3NV1QYmOxUI1a393ip0VEZXDazyhi0546MAFTGWjUZBNuaLpmU_lTF_KI-BBCPvsM5rHAfYD22equUfKqRLhsBIM6S7xs2iRxQ_TnmJ2SCFSxASeJ4ccIdw.jpg"
+     "remote": "https://cdn4.telesco.pe/file/VrP-VRX440OAcpzsMg89sspmfoTFmf2F32V2TPzaKUEacU7Kj4vjoUHHofs_ScDPJgIuNFWUaXnok4Aj_aFnLIReKDmRg3MumJjnQV9TKZD4Y1RpEFdNgGddZ0hMw1Wqo5DRrBG3BZtu6BQFRy-ReSWqOfiRxHOiIAR6rtMSGtm4TWR64eDyPajRWqmdhReC834qx-kASk99KMl8tRN3vq5vnfKlnb2umrMdNaLATctt58D6U-YWgysPUiDuA8K879Vgn2k5WnPAcUvj7N8U28zRwwR_C1dogna1b2fh6N4p-Ewzn8LtybTko3nDPKpS3iOq3cj5wt216n4Fi0IhGg.jpg"
     }
    ]
   },
@@ -653,7 +1123,7 @@
    "text": "🔴یه جمله کلیدی روبیو گفت امروز درباره کوبا که بعید می‌دونم کسی به جز ما ایرانی‌ها بتونه رنج و داغ نهفته در اون رو بفهمه:\n\n«کوبایی‌ها در همه‌جای دنیا می‌توانند با تلاش و شایستگی به موفقیت و بهروزی برسند به جز در یک کشور: کوبا!»\n\nاین تحقیر دیرینه باید با آزادی به پایان برسد. \n\n‌",
    "has_video": false,
    "date": "2026-12-30T16:38:08+00:00",
-   "views": "2.25K",
+   "views": "2.29K",
    "url": "https://t.me/dakke_khabari7/138031",
    "images": []
   },
@@ -662,515 +1132,20 @@
    "text": "🔴امروز تخت جمشید سفیدپوش شد.\n\n‌",
    "has_video": false,
    "date": "2026-12-30T16:38:08+00:00",
-   "views": "2.27K",
+   "views": "2.28K",
    "url": "https://t.me/dakke_khabari7/138028",
    "images": [
     {
      "src": "media/tg/138028_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/PRzsh1b7PfAdkQKmoFjt62EseLs2y5zudbXSgm6jIHuRRVaKdVmybMlFLRoFbbJNvKtNjvRKVwj7xE-NpcyeNVJw4FJzAhzpPGUNYbQcg0erN-vCAcYnXx3yCOJFhmxrwYk2uRO1nmvoyUHPWdON0P-KVGwnKe2xcjQqMGmFq5UPmf-lDYZdZ47HIx3hK7DoQvjwcrXVt_RaJjqIdYmbcuTogtzUSNJgNP14zqP2jB9y_8HQsWkjGt1i5bRxfHonoAOO2pSZADUSOkZxRRPEh1UtEjcqNq9v2HeaTK9hNv3DS7TCzEI2hvAqYLx8Eu6Ru-IiHA9XJYi_KxX8-5T3Cw.jpg"
+     "remote": "https://cdn4.telesco.pe/file/klqNN44F6jXsEN1-dFlyUrdlWfhuIPn9TywpqOib0Qh4Z5PahUMuT7DQ1q7udL3M4hPlpHVR_CnS0amoEcAkUQPAqFQZ6CjkvdY7e44YkR8oVaehuoRm1Hj98K3sI95dWew4n1vunV2ldFYiMDz0fgNsJb6y0473jnOCf7yRGkoN1nRagM4rd2zaLK9o-HMg01Jnycp5M-SLJVudobqVqb9Q4mk1fzNsAJbYyBD3nu_IDxOByDXBzFs6Wg8_yIfqLaqHHO8svueICFLTgzp7pGAcbJfUf0_l-oY9A1mlirkWdwRU608E7GSrHvtP_w6EuGiHF3_CjcxOTHSzeUy7NA.jpg"
     },
     {
      "src": "media/tg/138028_1.jpg",
-     "remote": "https://cdn4.telesco.pe/file/p-dFE1Nt1cd-Xg9-8TX0gcRl5d1OC4DB0ml56U9BBblv6rN-OpN5qLlEn32jkbj74RFjMWlpbpi2C2U4kPV4XCdP9ddpE9Ap0UMAzxaX7YElLqH7ucmaF-9eVZUJYV1f2_zZRXe9FOlZjcP3K_A77LzukanEPTr72uE4ili7B35LAzZ0eNwQQJKzzJwhGv3105fD9YuyG-MyPrJ8MmFAmVvCRFtu9QT_PiK1icKH8l4-owr7NvC-9xk0r4LdXQHBmp_QKh3Da79_HZJuHUPEz4X4lxVMARcIu8qVPfrxrs2w7hChhNAxUQnHEeX0-IMp4KYrmmO2GBbRuXhjWHQwZQ.jpg"
+     "remote": "https://cdn4.telesco.pe/file/AL6qR88PaRUf-gjB7rKMI4BVoBjjvNzQiW8vxSuhBfIO6dY5qH29ypf5_NA48cfbLj5GHg3ONsc2vPUu9Lrm0OgnLVbCU0UC_ME2U_PsI-MStNl9kxT1Ywac40FppaNBIbAU1OyiBKW7XVi9F0MC65hJEAiq_axT4qM8tSwZiCR-7hoAKM7oZeB0xbY6IYLrB1FIIRcUDLuxPR9CaOFmPG-oXqJiWZVpOgtvZzueCC9q2O01HvCcZUc3C1cC4iySqszIvvJguLMiIhBw-JG809IpeZWRO9Tig_l-R_PRhYWqk3nTHqRvkEUKaBOi2NUOawuxNHQLWIrIGICKIxklZQ.jpg"
     },
     {
      "src": "media/tg/138028_2.jpg",
-     "remote": "https://cdn4.telesco.pe/file/WY0SSf9mM4OcSciO39l7wsID78x6IO9US6yQCQ_hgXqTlHoTFWHAJhIMlO0GCvPvsPcYZGXu_4j8OP6J3UGaI_HkA-R367stH1bDrx9PEwQwUgKmfjo0nTbLaqMtqr1xPkRxzNTPJhhlVBExKkhOuNCkfNa8jzrYIZtc4YCXvS4O41nrXYRaDclENtDEa8gWDeXau-hdf-dEoXyx4g7vU-HCMi9992G4gDxalstyljZ90WjVZbvsrv7X5NV2qo-5Bn5iZVFFDBjDe7pbMqCW_Xk4OR4_kHrSuokBNfZYcELyjYL3uWlV697fgwUhGcb14vHfbg171vfNoeQ3R6oJyA.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138027,
-   "text": "🔴 می‌دونستین حتی آنا د آرماس هم پرستوعه؟ این روزا بحث کوبا داغ شده ولی آنا د آرماس شدیداً بین مردم کوبا منفوره و بهش میگن خیانتکار به کشور، حالا دلیلش چیه؟\n\nآنا د آرماس نه تنها اصالت کوبایی داره، بلکه تا ۱۸ سالگی توی این کشور زندگی کرده!\nتوی روزایی که مردم کوبا مقابل حکومت دیکتاتوری‌شون قیام کردن، از آنا د آرماس انتظارِ حمایت، ولی آنا چیکار کرد؟\nآنا همزمان با پسر رئیس جمهور کوبا که در حال سرکوب مردم بود وارد رابطه شد! این آقا به اسم مانوئل مشاور رئیس جمهور(پدرش) بود و خودشم جز سرکوبگران بود.\n‌",
-   "has_video": false,
-   "date": "2026-12-30T16:38:08+00:00",
-   "views": "2.24K",
-   "url": "https://t.me/dakke_khabari7/138027",
-   "images": [
-    {
-     "src": "media/tg/138027_0.jpg",
-     "remote": "https://cdn1.telesco.pe/file/czKuo-wkrsu96599tecmav9ZFxsOv5Hv0QO22DNun9BGfXrXE-nYtZP2J-t9Ee3E71oYoBhD0Z21OHNcM1rmH9plhDEcUhNa3GtSIdpARRi4LFJI8CyF7IElroN5iwlS6c28mw-Ob8RNUgAliBojWs2mVfokSrhF5bpDUi8-9NpLKDCpXtnvjevToaXkhEoD8xCyrMi1llXXNUw1IgVrs9Vn2PJU7zPfh1-8XX4S0oBD7fUS8sHR1zG16fu-RpzVWO6wmKPTS-e2n5AqidnCGoAr2kDaGCT8I-VqJtkcJ4kuovglpp2lPl_rqwFd59kwjKT_JOQDjlYC9iAbD2-u2w.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138026,
-   "text": "🔴داوود زارعیان، معاون شرکت مخابرات:\n\nفعلاً تصمیمی واسه تغییر تعرفه سرویس‌های اینترنتی ADSL و VDSL گرفته نشده و فقط ممکنه تعرفه‌های اینترنت فیبرنوری تغییر کنه!\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T16:38:08+00:00",
-   "views": "2.13K",
-   "url": "https://t.me/dakke_khabari7/138026",
-   "images": [
-    {
-     "src": "media/tg/138026_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/fgtA-YiWG4_sjxXN___PLfwehP7JxllpJHph6aV_fyDq8NLZeQxD6db3DsnB4jjB6g7h5GvohzYxL5ecCh3vCwuGdTnCbKw0ehUMigsoQ1xUXTL3uSsp7abLAuGMr4b0m4hn0LYWyEpzt6DgS0fVLPuYZ7manvPvVtYw65sO_c7BWs0MvP56sFf_dyWLm_Aszjw9Wn2iD4CjNmp17wnxZb4jlC5G-35w-yTXVoxxlZps9XUgbn2PgIFeKuScVpJgZgRtrdlKBVZYAWQLDwg5hCFLpRYHWbG1tQoKNmNaWphWjU_2UVjrbYvTf-FfW2CiQ3rdHvW_bjosjtnA_d6eNA.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138025,
-   "text": "🔴ارزش ۳۰۰هزار تومان در طول ۷سال\n\n‌‌",
-   "has_video": true,
-   "date": "2026-12-30T15:11:33+00:00",
-   "views": "2.2K",
-   "url": "https://t.me/dakke_khabari7/138025",
-   "images": []
-  },
-  {
-   "id": 138024,
-   "text": "❤️با نصب اپلیکیشن، بدون نیاز به فیلترشکن به تمامی قسمت‌های سایت دسترسی داشته باشید💻\n1️⃣2️⃣3️⃣4️⃣\n📱سایت رسمی وانیکس بت📱\n8️⃣کد هدیه بونوس 100% برای اولین واریز 💰💰💰👇\nIRANOFF\n1️⃣کانال فارسی 1Xbet👇\n📱 https://t.me/IRANOFF_1XBET",
-   "has_video": false,
-   "date": "2026-12-30T15:04:25+00:00",
-   "views": "219",
-   "url": "https://t.me/dakke_khabari7/138024",
-   "images": []
-  },
-  {
-   "id": 138023,
-   "text": "1️⃣ نسخه رسمی و بدون فیلترینگ 1XBET 1️⃣\n\n🎁 بونوس 200% برای اولین واریز (شارژ 3 برابری واریز اول📈)\n\n1️⃣ کد هدیه بونوس (لمس برای کپی): \nIRANOFF\n❤️سایت رسمی و بدون فیلتر❤️\n\n1️⃣ دانلود اپلیکیشن بدون فیلتر👇🅰g9\n📱T.ME/IRANOFF_1XBET",
-   "has_video": false,
-   "date": "2026-12-30T15:04:25+00:00",
-   "views": "2.22K",
-   "url": "https://t.me/dakke_khabari7/138023",
-   "images": [
-    {
-     "src": "media/tg/138023_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/ZQ4KB_KHq7Mj96axdLYvue-jvmTUwAtl97gkjRRZZlUSDv-zWThLMWbtCa0TG2RZXdWNybZMoQNSaI3BJ2HgdDQf0Cb5OJ-7K6Taor7d80sh7MVf714kOT1Y4azka5uFPpVsGD2B-Y-zHuVtyb5mM-wjEJHyiDFPIYFL0CLkvU_3fNk-AlKRQUULQ83X-T2QFqLc630h_eUql-na48VzFKeq7NKuVsZ8bceJJM19m8Nu-uoadLazKIiN-lyx4351G5FUzknX35eDFStoLcYWYowSQWzN6WfrC46KcOo2aLgQKHw0EvSZS_wLMNh-W3foc2k7MEl9q0-5T7gMe4QjcA.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138022,
-   "text": "🔴 یه خانوم میوه‌فروش ترازوی قدیمیش رو از انباری درآورده و خیلی اتفاقی متوجه میشه که قیمت میوه‌های سال 1400 داخل ترازوش سیو مونده ...\n\n▪️ گوجه کیلویی 12,800\n▪️ خیار کیلویی 10,500\n▪️ سیب‌ زمینی کیلویی‌7,500\n▪️ پیاز کیلویی 6,500\n▪️ کیوی کیلویی 19,800\n▪️ سیب کیلویی 13,800\n▪️ انبه کیلویی 44,000\n▪️ هویج کیلویی 12,500\n \n+ دیگه نیازی نیست قیمت‌هارو با زمان شاه مقایسه کنید، فقط کافیه با چندسال پیش مقایسه کرد\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T15:04:01+00:00",
-   "views": "2.18K",
-   "url": "https://t.me/dakke_khabari7/138022",
-   "images": []
-  },
-  {
-   "id": 138021,
-   "text": "🔴مثل اینکه دولت می‌خواد از سال ۱۴۰۶ یارانه دارو رو به‌جای شرکت‌ها، از طریق بیمه یا روش‌های دیگه به خود بیمار برسونه‼️\n\n\nفقط یه مشکلی هست؛ اگه بیمه دیر پول رو بده یا حمایت دولت کافی نباشه، هزینه بیشتری از جیب بیمار می‌ره\n‌",
-   "has_video": false,
-   "date": "2026-12-30T15:04:01+00:00",
-   "views": "2.2K",
-   "url": "https://t.me/dakke_khabari7/138021",
-   "images": []
-  },
-  {
-   "id": 138020,
-   "text": "🔴که مامورای موساد دی ماه\n\nمردم رو به قتل رسوندن؟!!\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T15:04:01+00:00",
-   "views": "2.05K",
-   "url": "https://t.me/dakke_khabari7/138020",
-   "images": []
-  },
-  {
-   "id": 138019,
-   "text": "🔴یه زمانی فیدل کاسترو دوتا ساعت رولکس روی یک مچ دستش می‌بست\n\nدر یکی از‌ مصاحبه های ‌خودش ازش سوال کردن که‌ چرا دو تا رولکس بستی؟\nپاسخ داد: یکیش به وقت هاوانا هست و یکیش به وقت مسکو\n\nحقوق یک‌ کارگر در کوبا فقط ۲۰ دلار در ماه بود\nولی خودش روزی ۱۰۰۰ دلار سیگار برگ دود میکرد\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T15:04:01+00:00",
-   "views": "2.06K",
-   "url": "https://t.me/dakke_khabari7/138019",
-   "images": [
-    {
-     "src": "media/tg/138019_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/kd82fhsIr648r2Mn2RswA84j4sw848G6KYX6iM_tCAbiDLnIL7wv6s8iymNgEu7gF2al67Lmhz-LpQuVZVIOAIEdS_6GlgcZewicZeOuWKpcoK-nv6RVSosIeJxFuU6b164kd5cN9cv8ADCzwXpaZaDB5_Gnkg0hgHZ-ItaER12mYDrwfNlzwn3cKDOFCQdER6gEd-Iu5MC5FC1hVI0M_6sYtnbTdspyfKk414IUZnea0VHUiQj6RFwN-5X0Rgv5ATgIg4bNm8StHqgD-iE02iINGXA_9eCy54ma9EaBus1Rylm69_2sHdyF1nmX23gYIdm5uUL2PTMFb4KU6bFlEQ.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138018,
-   "text": "🔴لپ‌تاپ های معمولی هم نزدیک ۱۵۰ - ۲۰۰ میلیون شدن...\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T15:04:01+00:00",
-   "views": "2.04K",
-   "url": "https://t.me/dakke_khabari7/138018",
-   "images": [
-    {
-     "src": "media/tg/138018_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/gygjvWMJxVBqERBd3xdntfDQkl8Cng_FDWPIoyH6nTl-K8fAKl-5N2PV3OGJxAo0EWh6y_7uzWMYNzkxp3xqEplsIl_E8HaMoH7zlY4QCZW42z9-Nsj0R0hLfzRTqdLy7otYIYy6Fc3KhkdzIYNOmqqp5Sxa6SRW8c4AlOHaKsEXurXXqxA5kX_mlHI3GhGJpR9eQnIoyjqOhTZa67ASo_gidKb7-4o_a3a0QK-H-TtRW466J_zC4ULGQk_WLVen3xlCJyjX23mZs1ilmxaDznQPMT6-me3U5Kd1Zgn7hRsR2x_-OKrhNKCsTwaNxkwNlZ92Z_UgQYeklXHiNRNEVA.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138017,
-   "text": "🔴نماینده مجلس: \n\nسال آینده قیمت بنزین دست‌کم ۵۰ درصد و گازوئیل بیش از ۲۰۰ درصد گرون میشه\n‌",
-   "has_video": false,
-   "date": "2026-12-30T15:04:00+00:00",
-   "views": "2K",
-   "url": "https://t.me/dakke_khabari7/138017",
-   "images": []
-  },
-  {
-   "id": 138016,
-   "text": "🔴روایت مجید شاکری از یک نمونه دروغ‌گویی یک مقام مسئول در مقابل دوربین تلویزیون!\n\nآن مقام مسئول جلوی دوربین گفت آمریکا نمی‌تواند صادرات نفت ایران را صفر کند؛ پشت دوربین آن مقام مسئول گفت آمریکا می‌تواند!\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T13:40:55+00:00",
-   "views": "2.08K",
-   "url": "https://t.me/dakke_khabari7/138016",
-   "images": []
-  },
-  {
-   "id": 138015,
-   "text": "فارس بت💎\nسایتی منحصربفرد و پر آپشن💎\n@FarsBetIr\n@FarsBetIr",
-   "has_video": false,
-   "date": "2026-12-30T13:40:41+00:00",
-   "views": "518",
-   "url": "https://t.me/dakke_khabari7/138015",
-   "images": []
-  },
-  {
-   "id": 138014,
-   "text": "🎁 بدون واریز 🟥🟥 میلیون تومان از فارس‌بت جایزه بگیر! 🔥🤩\n\n📋 شرایط استفاده از شرط رایگان :\n\n1️⃣ حداقل تعداد انتخاب‌ها در هر شرط میکس: ۱۰ انتخاب\n2️⃣ حداقل ضریب هر انتخاب: ۱.۴\n3️⃣ حداکثر مبلغ دریافتی از شرط رایگان: ۵۰,۰۰۰,۰۰۰ تومان\n4️⃣ شرط رایگان فقط برای مسابقات فوتبال و رویدادهای مشخص‌شده قابل استفاده است.!\n\n🔴 فارس‌بت؛ هیجان در هر انتخاب!\n\n 🔹ورود به سایت: 👇\n✅ https://www.farsbet.com/fa/\n\n🌐 کانال رسمی ما: 👇🅰r9\n✅ https://t.me/FarsBetIr",
-   "has_video": false,
-   "date": "2026-12-30T13:40:41+00:00",
-   "views": "521",
-   "url": "https://t.me/dakke_khabari7/138014",
-   "images": [
-    {
-     "src": "media/tg/138014_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/pio3ydhnxIBVM9qNXGC_p5QMWEzJX8knC5yMbsqDh-4NEvnWzpnvJTWaFsmgGcHwD-BAdC1prp_mndWtxvqdoQ0pISFg2uvqJrnRFJkVxrwCvgzIpEL2-izFOdPry2hzCC73ZfyAyHuMhnApaMS4_0xBgdmiHZQDmgvteXg_GtQDBaf1PF91cmAyQimuKI-_MXUV5OfsapPlwqgQZJ6itV-_LK2CSkK9hboPGY-SukporoQXXGtoU9OgqSnO7YMrAWf9GfeELASyfBYwu43iZKg-SFnIM92BfnAaclJVVDgSFXT3VLSTQBKQcR3i8l2Q5Gq6cG7vlsjO8f7b8_eUPQ.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138013,
-   "text": "🔴توصیه فواد ایزدی به مردم: \n\nمردم کوبا روزی ۲۲ ساعت برق ندارند و مقاومت کردند\n\nمعلوم نیست مردم ایران اگر روزی ۱۸ ساعت برق نداشته باشند، مقاومت ‌کنند! ولی مردم کوبا مقاومت کردند، مردم هم باید مقاومت کنند\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T13:40:16+00:00",
-   "views": "1.96K",
-   "url": "https://t.me/dakke_khabari7/138013",
-   "images": [
-    {
-     "src": "media/tg/138013_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/s6DNgOlA1QBFEXUVW_JNuAFzHLG45uGwHpVFYVmYozmNDDJxPgPaX9ia2FRxTwk9vHFVwYg7CRE4j_i-voA-9AtZ1EGaLkrkuZh03noDFHRl29LeXZqv4nRmk1Y6ii39UMWIpm8AbSfLTHM8XZCVDlDUYUPtpN0SndlOD8-AnvRtXkVv_faaOWmfPeiUOJMvNaY1SnJrLwM480rYxr8F3GRpRjqpIQA1DEPTHhrgAZKDAWxM2ZFihw31qTBlBQVWP8MB6g134E6fC_OMZQQaN_G0aCGwj9ngrSE3gzCegmDenMQJimsx-n2lLSkgNerizPz7GMAKelV-q6nGQa6ddw.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138012,
-   "text": "🔴یکی از حامیان حکومت:\n\nما با معترض‌ها پدرکشتگی داریم و دنبال بهونه‌ایم تا انتقامی که نتونستیم از ترامپ و‌ نتانیاهو بگیریم از‌ معترض‌ها بگیریم.\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T13:40:16+00:00",
-   "views": "2K",
-   "url": "https://t.me/dakke_khabari7/138012",
-   "images": [
-    {
-     "src": "media/tg/138012_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/BqBFWXfbV3urHFDmlnn9HUVBEDBqud7U3purBS7LK2y5uQpol7BEWvqSrgGwZK-Tmkv37PFfg-EpU9bOa-wZDEv3RgHknyeK_KFmM4JNYkHOmJ1m07A5xxgYVkZ6-Nr3n_jZJx6O9PwOQfUzVG9i41UMjsykhSAt08AXSW_vTBAyZJmulioBdBDUpf9E0cp9TtWAQv82CasUURztqDGK2frTamQYEqAXQMeURBCASbvFcSjHNo2Z5ujfl8jzA_kiFeR8gVjnQ-XgEdLcBb1JH_gYrz2NVImCx96nb8EtSrja_5ceMa9t_8oGhuNmlYDxZOnGeynXaujbCD2PiFVmug.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138011,
-   "text": "🔴درآمد ماهانه به دلار:\n- کوبا:: ۸ (سالی ۹۱)- ایران: ۸۵ (سالی ۱۰۲۰)\n- اروپا: ۳۷۰۰ (سالی ۴۴ هزار)\n- آمریکا: ۵۹۰۰ (سالی ۷۰ هزار)\n\nکوبایی باید بیش از ۶۰ سال کار کنه تا به حقوق یک ماه آمریکایی برسه.\n\nچپ قول برابری داده بود.\nراست هم می‌گفت: همه به یک اندازه فقیر شدن\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T13:40:16+00:00",
-   "views": "2.02K",
-   "url": "https://t.me/dakke_khabari7/138011",
-   "images": []
-  },
-  {
-   "id": 138010,
-   "text": "🔴 دبیر ستاد ملی جمعیت:\n\n۷ میلیون و ۵۰۰ هزار پسر و ۶ میلیون و ۹۰۰ هزار دختر بین ۲۰ تا ۵۰ سال تو ایران مجرد هستن.\n\nمیانگین سن ازدواج دخترها ۲۴ سال و نیم و سن اولین فرزندآوری ۲۷ سال و نیمه که در کلان‌شهرها به ۳۱ سال می‌رسه.\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T13:40:16+00:00",
-   "views": "2.09K",
-   "url": "https://t.me/dakke_khabari7/138010",
-   "images": []
-  },
-  {
-   "id": 138009,
-   "text": "🔴کارشناس تلوزیون: \n\nچرا فکر کردید کالا برگی که دولت میده خوب نیست؟! \nکالا برگ باعث شده همه مردم مرغ و روغن و برنج داشته باشن و زندگیشون تکون‌ بخوره. \n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T11:31:49+00:00",
-   "views": "2.16K",
-   "url": "https://t.me/dakke_khabari7/138009",
-   "images": []
-  },
-  {
-   "id": 138008,
-   "text": "🔴در ۱۸ و ۱۹ دیماه،\nخیلیا مفقود شدن،  با هم خاک شدن، سیمان ریختن رو جنازه هاشون و ...\nولی اینکه بخواهی به جنازه ها رحم نکنی،\nتجاوز کنی، به رحم خانوم ها شلیک کنی و بعد درش بیاری، موهای خانوم ها رو بتراشی، اینکه هر چی داشته باشن بدزدی وووو\nتو کل دنیا و تاریخ بشریت قفله!!\n\nبا چه وحشی های بی شرفی طرف هستیم واقعا !!\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T11:31:49+00:00",
-   "views": "2.15K",
-   "url": "https://t.me/dakke_khabari7/138008",
-   "images": [
-    {
-     "src": "media/tg/138008_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/AosPX3-tNZ0NrnwKvUqVCEgnq4qLUMsCVnQuRxt51e2PK-QnivkRqXY2ZqxYHYOQUxJwL6Ow3qgmNb3CsBWlJ4YQ2LoVuR8Cnvph-G99FzUrNikDkDFjISt8f8remH0WK3KD97ngm6Qcj4zLuLcen1TX_v7--g-NnnBDx4c0negHc9GkXh9A8KsKrOD6_VraqsvMsDQhSzNp8YAgQ128zRI0-lpwxWGpR8vaBs4W0_9TG133yntOvy7LZinwHbO-HJnkiFGfej6IsPhny3omiFhrtdWuuRt5OWG-IfGt2RdNKopNDOUYdAr7t542LKH6wSVZQLjicrATQ1c3_ufDLw.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138007,
-   "text": "🔴 فوری: اینترنت دوباره ۴۰ درصد گرون میشه!\n\nاز شنبه هفته آینده قراره بازم اینترنت‌ها رو ۴۰ درصد گرون‌تر بکنن\nاینترنت همراه تمامی اوپراتورها وADSLو فیبرنوری و تلفن همگی ۴۰ درصد افزایش قیمت میخوره😐\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T11:31:49+00:00",
-   "views": "2.1K",
-   "url": "https://t.me/dakke_khabari7/138007",
-   "images": [
-    {
-     "src": "media/tg/138007_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/cTTV_HyNao0JUc01WHjnGMXoItjzMjk9U_bqt4e3isbCVHf8uHu5lg1YB2JYiHmhOVzVrRbfkmCtrgw3PU7GoAOYncz_wpSVylqpN3M6LfFCGBrBex_XNyVwiY06xaW5Y1CEHgFZWlFApa6p6A8n2yIJ_LjjI23KeZ-jvCIFZIKivNHlfguszYHoFdQDVk-MAArevJDl_QID0fGqzu-mO3hIRizhmCJsUQtF8_kD3dQroyuFPtoBmHjtMEMedfgz-hnc7SaHrzujNNpX6AmAWBjfyQo7IdJgsVi5ewLhy9xSAME04cFey5BkfNF_RNxHB48_fFfDuaEcuFFthqERSw.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138006,
-   "text": "🔴حسین شریعتمداری:\n\nقراره دولت بیانیه ای راجب حوادث دی ماه 1404 منتشر کنه که نباید این کارو انجام بده یکی باید جلوشو بگیره.\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T11:31:49+00:00",
-   "views": "2.07K",
-   "url": "https://t.me/dakke_khabari7/138006",
-   "images": []
-  },
-  {
-   "id": 138005,
-   "text": "🔴 طبق گزارشات، جمهوری اسلامی برای برخی شهروندان، به‌خصوص معترضان سال گذشته، پیامک تهدیدآمیز فرستاده که اگه تو تجمعات و اعتراضات شرکت کنن، باهاشون برخورد می‌شه!\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T09:47:13+00:00",
-   "views": "2.17K",
-   "url": "https://t.me/dakke_khabari7/138005",
-   "images": [
-    {
-     "src": "media/tg/138005_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/bToob17pG-_eU8rXmUstOwopCRJGZz20m3I7_W1jGuVumnLORxuhht3fGYVuP-IsUkdAbNhOiYquWQrAuuVF_2r_WNLlL6WdvyUR064ioLXsyDn-9YJFjNthau_PX5M9iaMFI8GALTmAwKZxkUoIVi211VRLx7vtAhpJVmR066QAHfmDAUf4SyiRvxoKMP5qBWLiBHrL3bzM1yX0-K5xxTML4qvpK_KAbPbvmudtpq3Q20VBki6JAX3ame3Q5qyUZ3MfiX7A4-N8Ouaa5YMNT-1KnLU6U3JJPZOuvuN58kSM-vWV0wLlC0x624EcXR-GYhPh72mvNnK2ZC-e73B-zA.jpg"
-    }
-   ]
-  },
-  {
-   "id": 138004,
-   "text": "🔴 دختر خود فیدل کاسترو رفته رو آنتن سی‌ان‌ان می‌گه بالاخره داریم کمک می‌گیریم تا از شر استبداد خلاص بشیم، اون‌وقت یه عده چپ ایرانی و اروپایی معتقدن ترامپ حق نداره حکومت کوبا رو عوض کنه و تغییرات باید از داخل رقم بخوره!\n\nیعنی شما گرسنگی بکشید تا مبادا آرمان‌های چپ خدشه‌دار بشه!\n\nبی‌پدرهای کم‌عقل...\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T09:47:13+00:00",
-   "views": "2.19K",
-   "url": "https://t.me/dakke_khabari7/138004",
-   "images": []
-  },
-  {
-   "id": 138003,
-   "text": "🔴‌ ‌‏حسین مرعشی: من به مذاکرات با آمریکا پس از نتانیاهو خیلی خوش بین هستم!\n‌",
-   "has_video": true,
-   "date": "2026-12-30T09:47:13+00:00",
-   "views": "2.21K",
-   "url": "https://t.me/dakke_khabari7/138003",
-   "images": []
-  },
-  {
-   "id": 138002,
-   "text": "🔴هواشناسی:\nایران قراره منجمد بشه و دمای هوای بین ۸ تا ۲۰ درجه کاهش پیدا کنه. همچنین از امشب موج جدید بارشی وارد کشور میشه و طی ۲ هفته برف؛ باران و سرمای شدید در پیش داریم.\nبا سردتر شدن هوا؛ ناترازی انرژی هم بیشتر میشه و باز هم احتمال تعطیلی کشور وجود داره.\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T07:15:29+00:00",
-   "views": "2.47K",
-   "url": "https://t.me/dakke_khabari7/138002",
-   "images": []
-  },
-  {
-   "id": 138001,
-   "text": "🔴نخست‌وزیر ترینیداد و توباگو خطاب به ترامپ:\nشما دیکتاتور ونزوئلا را سرنگون کردید. این اتفاق تقریباً یک سال پیش، در ماه ژانویه رخ داد.\n\nمن امیدوارم که در ماه ژانویه سال آینده، ما دیکتاتورهای بیشتری را در همین کشور، یعنی کوبا، سرنگون کنیم.\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T07:15:29+00:00",
-   "views": "2.29K",
-   "url": "https://t.me/dakke_khabari7/138001",
-   "images": []
-  },
-  {
-   "id": 138000,
-   "text": "🔴 اشکان خطیبی؛ بازیگر:\n\nجمهوری اسلامی بدترین شکنجه هارو رو من انجام داد و من گفتم این ها با مردم عادی بی‌گناه چیکار میکنن؟\nخانوادم رو تهدید به کشتن و تجاوز کردن و حتی کارشناس تروریستی بخاطر یه استوری از من بازجویی کرد.\nهمین باعث شد من از کشور برم بیرون و یه قدم بزرگی بردارم برای کمک به ازادی در کنار شاهزاده رضا پهلوی و امید دارم که ازادی نزدیکه.\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T07:15:29+00:00",
-   "views": "2.16K",
-   "url": "https://t.me/dakke_khabari7/138000",
-   "images": [
-    {
-     "src": "media/tg/138000_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/CAXgr53utmjssUsKGd9ddhPJni8GBsSWy6gBcl89wZ2Enw2rwCae02Hd2NZi3NtYsUlE2kmhyOOsqD-kV4rVykcodKuHBBO7Uz3HgFLoKWOLGhUIG1gTKq0xscmVnbv0wRvA5LvJh9jl52LMQTWeuR6KM7vDu7dhmMQolcyRw8RWw64dRxE9UE9EWTItlY-RC_K0YRRXDoVUNbnWrsmgD8JAs-GSCD3PIP5wEwojhkLP-Y9JZ5mGD4e1LTa7NlX8Td2_1Ywhe7JSh8NyMbHyCxoe_05rN5YChfsmZUAhyS_tPfWlYxC3uhbTigGkCZqdhr4dArwYrKr-ux1vOb0uFw.jpg"
-    }
-   ]
-  },
-  {
-   "id": 137999,
-   "text": "🔴‌ ‌‏پرویز امینی: \n\n«اگر قرار شد قانون اساسی را تغییر دهیم باید مسئله نظارت بر انتخابات را از دوش شورای نگهبان برداریم.\n\nوقتی من این مسئله را مطرح کردم یکی از افرادی که مسبب رد صلاحیت علی لاریجانی است با من از شورای نگهبان تماس گرفت». \n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T07:15:29+00:00",
-   "views": "2.07K",
-   "url": "https://t.me/dakke_khabari7/137999",
-   "images": []
-  },
-  {
-   "id": 137998,
-   "text": "🔴مردم کوبا واسه رسیدن به آزادی خوشحالن...\nاما عرزشی اینجا زوزه میکشه...\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T05:35:55+00:00",
-   "views": "2.18K",
-   "url": "https://t.me/dakke_khabari7/137998",
-   "images": []
-  },
-  {
-   "id": 137997,
-   "text": "فارس بت💎\nسایتی منحصربفرد و پر آپشن💎\n@FarsBetIr\n@FarsBetIr",
-   "has_video": false,
-   "date": "2026-12-30T05:35:35+00:00",
-   "views": "1.93K",
-   "url": "https://t.me/dakke_khabari7/137997",
-   "images": []
-  },
-  {
-   "id": 137996,
-   "text": "🎁 بدون واریز 🟥🟥 میلیون تومان از فارس‌بت جایزه بگیر! 🔥🤩\n\n📋 شرایط استفاده از شرط رایگان :\n\n1️⃣ حداقل تعداد انتخاب‌ها در هر شرط میکس: ۱۰ انتخاب\n2️⃣ حداقل ضریب هر انتخاب: ۱.۴\n3️⃣ حداکثر مبلغ دریافتی از شرط رایگان: ۵۰,۰۰۰,۰۰۰ تومان\n4️⃣ شرط رایگان فقط برای مسابقات فوتبال و رویدادهای مشخص‌شده قابل استفاده است.!\n\n🔴 فارس‌بت؛ هیجان در هر انتخاب!\n\n 🔹ورود به سایت: 👇\n✅ https://www.farsbet.com/fa/\n\n🌐 کانال رسمی ما: 👇🅰r9\n✅ https://t.me/FarsBetIr",
-   "has_video": false,
-   "date": "2026-12-30T05:35:35+00:00",
-   "views": "1.94K",
-   "url": "https://t.me/dakke_khabari7/137996",
-   "images": [
-    {
-     "src": "media/tg/137996_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/tTQAKF98L4lu_U4zAp31OZPboTw4nuH7SRUgPeb7wwxjnpuQCI2udt05rq1C03gI4lCvK3psXiihQ0_USX0W_wNHgK0n5F7Wu5J2PvbxPo5_zzM0niDWRx047kPjWIcJn8LJVkk1HBcFFUL6M6hqg1eTvXcOA5dq2D_edTM0m3cW4RSKxoDXmVA1UrYV-D-IL2Y7KV2QdblY0DNMTnPZgTo9hb7avzb5aprbp3l8TuGed9PuYkeF71ycmW9SXuNkjDr1E3otmFE9OsJ8t1KfYYKac_q5VyM3Tuk9EDnKzbxSV4oxJ6lZfmG8ErfyWcTWMj_-9to_SRvWExVmTBBd8A.jpg"
-    }
-   ]
-  },
-  {
-   "id": 137995,
-   "text": "🔴دختر کوبایی که پدرش در آمریکا پناهنده سیاسی شده، به تجمع کنندگان ضد جنگ در نیویورک می گوید: شما سوسیالیست ها هیچی در مورد کوبا نمی دانید مردم آنجا از گرسنگی میمیرند…شما از قاتلان حمایت می کنید.\n\n▫️با زیرنویس فارسی\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T05:35:19+00:00",
-   "views": "2.07K",
-   "url": "https://t.me/dakke_khabari7/137995",
-   "images": []
-  },
-  {
-   "id": 137994,
-   "text": "🔴دی ماه، عقیده سیاسی نیست که سرش اختلاف داشته باشیم بلکه یک جنایته!!\n\nشما یا طرف قربانی هستید یا جنایتکار.\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T05:35:19+00:00",
-   "views": "1.98K",
-   "url": "https://t.me/dakke_khabari7/137994",
-   "images": []
-  },
-  {
-   "id": 137993,
-   "text": "🔴 میزان واردات نفت چین از ایران در ماه نوامبر به فقط ۱۷۰ هزار بشکه در روز کاهش یافت؛ رقمی که نشان‌دهنده افتی ۹۳ درصدی نسبت به رکورد ۲.۵ میلیون بشکه‌ای ماه مارس است.",
-   "has_video": false,
-   "date": "2026-12-30T05:35:19+00:00",
-   "views": "2K",
-   "url": "https://t.me/dakke_khabari7/137993",
-   "images": [
-    {
-     "src": "media/tg/137993_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/Yfq2q-k5_XJQfYIQmcZ9ys9irXT8BORECNf4TTH9JFChMHhJymJVTLY9mvRU5jFmhuv8mW-TGOEqtcsiLIVBbYW4fA-SGVFXax4DcvmsWkKL16PJVmlHOcSZH-iivLxQiXJ-5Ju9G6-GsNHPL-AtNOv8Q-NE1TuTTpRPDyIyMbOprocBmLWg3DpapxyVUVkb7akJrQ_jBsHHwnM61uIV61EvmejJn4ZwVmgU6I4OHmfbvSSDmHua96CnBj2V0TikMpVfPa8Sbx8gMBZ-ZA5aaFdG9ql7H_IJ99H_WwMlyNdlbl2-Ip5OHxO1vawEQKBNwoDYhIACU_GTQHaXvvMa7Q.jpg"
-    }
-   ]
-  },
-  {
-   "id": 137992,
-   "text": "🔴‌ ‌‏مرد کوبایی: «ما در جزیره‌ای زندگی می‌کنیم که دور تا دورش را آب گرفته. همه جا ماهی هست. اما دولت به ما اجازه نمی‌دهد قایق داشته باشیم و ماهیگیری کنیم، چون می‌ترسند به آمریکا فرار کنیم. ترجیح می‌دهند ما را در حال گرسنگی ببینند.»\n\n▫️با زیرنویس فارسی\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T05:35:19+00:00",
-   "views": "2.03K",
-   "url": "https://t.me/dakke_khabari7/137992",
-   "images": []
-  },
-  {
-   "id": 137991,
-   "text": "🔴مراد ویسی، تحلیلگر ارشد ایران‌اینترنشنال، گفت: «سرنگونی جمهوری اسلامی به خواست اصلی اکثریت مردم ایران تبدیل شده و آنچه باقی مانده، مسئله زمان است؛ حکومتی که مشروعیت، مقبولیت و کارآمدی خود را از دست داده و تنها با تکیه بر سرکوب در قدرت مانده، روزبه‌روز ضعیف‌تر و مردم در برابر آن قدرتمندتر می‌شوند.»\n‌",
-   "has_video": true,
-   "date": "2026-12-30T05:35:19+00:00",
-   "views": "1.94K",
-   "url": "https://t.me/dakke_khabari7/137991",
-   "images": []
-  },
-  {
-   "id": 137990,
-   "text": "🔴حاجی دولیگانی، نماینده:\n\n هرکی بیاد خیابون سرباز دشمن هست و کارش تمومه.\n\nپ.ن: فامیلیت چه قشنگه \n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T05:35:19+00:00",
-   "views": "1.8K",
-   "url": "https://t.me/dakke_khabari7/137990",
-   "images": [
-    {
-     "src": "media/tg/137990_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/lxWEIVCCCqY7lwrQsE6b92ariflAcLxyBSNFf1xFL_XiF66nzNiMroVJHJDdOxgUhhMsH1vq__4ySG3E4wftaOQ_jr5j0_isfJmJtfSK535coWX_FyWHNhyPGlBCnhVp8keSf1mqYUTzwJPyHrE4rqanhkBTMC2tl7CYDV3BSZJo75A1z3zTcHSiGbxpVk8mZ46t36MX7oaFQhSSwM1p4AcWFRGPvKTjTCQTHqA3if4uVw4vkQXLHSs8RmLPJcLaCxHIpzPCnF95y8dPsGJnFyu9MlTkfuQcwKEnABqaxHoVZeSDmmnSUlnxO5gSTJuf0Ylon7H9mHiQh23j-ng4kQ.jpg"
-    }
-   ]
-  },
-  {
-   "id": 137989,
-   "text": "🔴بابک زنجانی:\n\nمحاصره ایران بیش از آنکه خارجی باشد، داخلی است! \n‏وقتی انبه و موز وارداتی ارزان‌تر و راحت تراز گوجه‌قرمز ساوجبلاغ در دسترس است، باید ریشه بحران را در مدیریت داخلی جست‌وجو کرد.\n\n‏پاکسازی عوامل تضعیف‌کننده ایران، امروز اولویتی حتی بالاتر از مقابله با اسرائیل دارد.\n‏اینبار قشر ضعیف هدف مسولان نفوذی و دشمنان ایران است.\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T05:35:18+00:00",
-   "views": "1.8K",
-   "url": "https://t.me/dakke_khabari7/137989",
-   "images": [
-    {
-     "src": "media/tg/137989_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/X10TqqJ8-PVFcDqD7jQwfWktInEb-yj4ZDPLy6OM6JwjxaxXRZHhZOveR6Ky9vxDgdQmYRrUui4018_Mm7fatnax58ai9zGO79YOibi2fxyu2emfhhM6yOlfrgMNO3irrqG7Xf9Mp_ck25SI_-zRVj9BXWTbC2wWambC1sWsIcrvEfIG3McsZA511fQv6xB8tqQeXYsob3R3pHG7fZL7M5XFfCGzTJHv_f1W0a6X-DdqqUj7ePjjiolF-BbE2yRAmFX-Pfr6TwZ3VjPB9tY5FDn0hRbWA2DydsfwvaCY5jgMP3ih-qaBB2lPxMCQ05BWE49zuf8xmnWU4ET7qdtOcA.jpg"
-    }
-   ]
-  },
-  {
-   "id": 137988,
-   "text": "🔴عباس عراقچی، وزیر امور خارجه جمهوری اسلامی، درباره تحولات عراق گفت: بین تهران و بغداد سوءتفاهم‌هایی پیش آمده بود اما ما قصد دخالت در امور داخلی هیچ کشوری نداریم، از جمله عراق.»\n\n\n\nاو با اشاره به سفر هیات عراقی به تهران مدعی شد گفت‌وگوهای انجام‌شده به ایجاد آرامش در عراق کمک کرده است.\n\n\n\nعراقچی همچنین با اعلام آمادگی جمهوری اسلامی برای ادامه این تلاش‌ها گفت: «گفت‌وگوی طرف‌های مختلف عراقی، فکر می‌کنم تنها راه‌حل اختلافات است.»\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T05:35:18+00:00",
-   "views": "1.74K",
-   "url": "https://t.me/dakke_khabari7/137988",
-   "images": []
-  },
-  {
-   "id": 137987,
-   "text": "🔴خبرنگار به وزیر آموزش و پرورش : آیا تدابیری برای مقابله با سرمای کلاس های درس دارید؟\n\nوزیر : تدبیر نمیخواد دیگه، ناترازیه لباس گرم بپوشید!!!\n\n‌",
-   "has_video": true,
-   "date": "2026-12-30T05:35:18+00:00",
-   "views": "2.01K",
-   "url": "https://t.me/dakke_khabari7/137987",
-   "images": []
-  },
-  {
-   "id": 137986,
-   "text": "🔴روغن جامد ۵ کیلویی آذر پارسال ۵۶۰ تومن بود و الان ۲ میلیون و ۵۰۰ هزار تومن شده و با افزایش قیمت ۳۵۷ درصدی بیشترین تورم مواد غذایی رو تو یکسال گذشته داشته\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T05:35:18+00:00",
-   "views": "1.78K",
-   "url": "https://t.me/dakke_khabari7/137986",
-   "images": [
-    {
-     "src": "media/tg/137986_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/chzAJPtZkx7b1ZVeuZLE4DJ0dm2vZNacwiSO_GYg4md9vOqEKUWYREcw9jnEPxCgxkK7h1vIqjhkw8e3SeNZeYN8OJHDYnIYhsLsEcmS7vSI8vwwKjvHbKa9FWEdEMgbZRN-YycFUBlSZ787XEMXMboAkChdomqtGO6KfLvN98NcMvR4t4ZjzLCWiSczUwUEIB4NS1XFt-gv7rJy0unCURW3dVsPj9eZqDTOA70ATanWieWKPrHH_WTmfxS_0EG7j5veFbkNPaz9O8JdCKZGWrvKbFNJz7Dl42Zd8IsEsWOC4cbfom7SLB8nrEa0q9c8C6Hw1GRzAYn5WHD2eVYgOg.jpg"
-    }
-   ]
-  },
-  {
-   "id": 137985,
-   "text": "🔴برای ۵۰۰ هزار تومان ،مردم ایران رو قتلعام کردید؟\nکثافت بزنن به رگ و ریشه‌تون‌.\nکثافت بزنه به خون نجس‌تون.\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T05:35:18+00:00",
-   "views": "1.71K",
-   "url": "https://t.me/dakke_khabari7/137985",
-   "images": [
-    {
-     "src": "media/tg/137985_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/OTR-FPaLOLQ9yOFlQOL6oiH0P3rsYoFFXYScf_XrQerg8M__zSYhuXgARxDe8gkFeMbCP8ImEsZjlVh1g_VJfGGrjyukFsa6sLO6_O9FZi-ZYUp-aQ-3TbhvaVtdSfao481hcKhPpAR-gCsscLfu9gor2gJ3tSrW0g3uW9VOllkLfFJBaUg697P3dbBGsNkxjrVscZbgsvQ_65zX3xd6nu1CdEm5eTfKlPA_9SlvFMCErN1AnGGy2s12CjvccXwRdXcvEn8WHZmITFpmBPauubiYhT1fIkkRG7lArdQBkjEGZ7Yjr6Lip2BlCFje7auFFns-BOW_C_mx_mHQf-fiuw.jpg"
-    }
-   ]
-  },
-  {
-   "id": 137983,
-   "text": "🔴جست‌وجوها به پایان رسید؛ نیلوفر، بی‌جان پیدا شد!\n\n«نیلوفر تریچی»، دختر 19 ساله اهل اهواز، روز 30 آذرماه حدود ساعت 17:35 از خونه خارج شد. \nخانواده‌ش فکر می‌کردن مثل همیشه به باشگاه ورزشی نزدیک خونه رفته، اما چند ساعت بعد متوجه شدن که نیلوفر اصلاً به باشگاه نرفته و هیچ خبری هم ازش نیست.\nحالا بعد از 8 روز بی‌خبری، یکی از شهروندان یه جسد تو رودخانه کارون دید و بعد از خارج کردن پیکر از آب، مشخص شد که نیلوفره...\nهنوز مشخص نیست تو این مدت چه اتفاقی برای نیلوفر افتاده و علت مرگش چی بوده...\n\n‌",
-   "has_video": false,
-   "date": "2026-12-30T05:35:18+00:00",
-   "views": "1.7K",
-   "url": "https://t.me/dakke_khabari7/137983",
-   "images": [
-    {
-     "src": "media/tg/137983_0.jpg",
-     "remote": "https://cdn4.telesco.pe/file/eJk2EZPRcz0iS19gztDrc4WsOetMp8FVyXTfyVss8-RJePdFQtLnRF_uH8PxcTs2wvzgHievQ493-UZVzEzBUPmOG_9nMakBEbN33LjvnWSNPurpEKXvFpISshnhquF1MsOV0Qqi5rv_3b1Tgu0n0V238DCIcTU_fVkUzRa6-rfgBXuqHTW8jy42qz66ymkd3FZN0xm5foKzcGs97nkmMhzJ3U_539okO7ky3PE45F9Cfr8Y_tLNIAN1TMT5gTfJaRtiYG34BeaGwvjBEkiKasfBagzgWYdWFzSdi0s6DlGlqfFr7ORf8zsPf_RFQRAAtHiOQsoU3XDBbxs9Du9GjQ.jpg"
-    },
-    {
-     "src": "media/tg/137983_1.jpg",
-     "remote": "https://cdn4.telesco.pe/file/aJL2OoU6m3QaQcz08DFniIQzYP8RCT0H8Woa3Vs4PMSMCAHC-oe3b2jRk9FJ9SGw5RIhjD9AhbDXwsAxYM8fPr_XKbUBO4EqQOkjv7C71LtA2uKmkw27eJDWcuhwS5qaAgoMIhSGJcEdjBncel-rIcY-eMNARu2eYQAT4jXZ8B7bh-JoxU4KPZ3mwMuLY-lsl8hvQl3TMfT35FiS5CS60_lmcM0pRhE8_NEkPM-zz80QVUdWkSsBAWzEMEHQ5LkhmJJwvsiPyhoUl9Lv9DWO8Kc9iLmiaxU9tIF43SFf6kFjufeeqZHYiojq5M9WhnbnAgc14WLin87wBEu2s7hrVA.jpg"
+     "remote": "https://cdn4.telesco.pe/file/Y_iecDUqQoYZg474A42piLtUuT2f_mCuwV8GddDRS7FWrcs1vXPZw-H60riTDJExlDoiC3mFIfFzNnjPj69oqQeTQplsI5EnRlxaGM_R3CriLxeVzBm_R9FE5iguAi0bUYWcL0kE4sc1oJLzOBptdqf3PaWKltssgHY_cSe2J-yX1eUfaFr7XAR8qSoGXt3w22TIMuMqHVLj7HXJj52PkFJsNhFpVI37uEx0_fGp-1O4HfrqPWB3EkjKRfvduRIR-U0TdIyNtsycLxF030iJh7Bw6ho8E78pNs9B3DdHW7GK6ZF7ofcZsNxkJDy3XhCMNhAJMRGRaf2l7zrrJp2kbg.jpg"
     }
    ]
   }
